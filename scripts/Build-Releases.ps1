@@ -120,7 +120,7 @@ $packages = [ordered]@{
 if ($SaveSlotOnly) { $Package = @('save-slot') }
 if (!$Package) {
     $Package = @($packages.Keys | Where-Object {
-        ($_ -ne 'dragon-skin' -or $DragonSkinArchive) -and ($_ -ne 'bonfire-fusion' -or $BonfireDll)
+        $_ -ne 'gallery' -and ($_ -ne 'dragon-skin' -or $DragonSkinArchive) -and ($_ -ne 'bonfire-fusion' -or $BonfireDll)
     })
 }
 $selected = @($Package | Select-Object -Unique)

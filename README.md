@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-Unofficial mods for Annihilated. See what an enemy will do next, retry a fight with F9, or revisit story scenes and CGs. Set up tournaments with the Cup mod and review runs in the offline referee tool.
+Unofficial mods for Annihilated. Preview enemy attacks and retry fights with F9. Set up tournaments with the Cup mod and review runs in the offline referee tool.
 
 [Downloads](#downloads) · [Install](#download-and-install) · [Cup and referee tool](#the-cup-and-referee-tool) · [Offline repair](#repair-cpp2il-offline) · [Releases](https://github.com/BrickAZ/Annihilated-Mods/releases)
 
@@ -10,18 +10,19 @@ Unofficial mods for Annihilated. See what an enemy will do next, retry a fight w
 
 The [v1.0.6](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/v1.0.6) game installers target Windows x64, Steam Build `26845264`, and MelonLoader 0.7.3. Each mod has its own package.
 
+> **Story Replay & CG Gallery is deprecated.** Maintenance has ended. Older releases are kept for reference. To uninstall, close the game and remove `Mods/AnnihilatedGallery.dll`. Keep `UserData/AnnihilatedGallery/` if you want to retain cached images.
+
 ### Everyday play
 
 | What you want to do | Download | Guide |
 | --- | --- | --- |
 | See the next attack's damage per hit and hit count, or hover to see available moves | [Enemy Intent Display v0.2.0](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-EnemyIntent-Build26845264-Online.zip) | [Guide](EnemyIntentMod/README.md) |
 | Press F9 to restart the current fight | [F9 Room Retry](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-RoomRetry-Build26845264-Online.zip) | [Chinese guide](RoomRetryMod/使用说明.md) |
-| Revisit 38 story entries or browse 597 CGs from the title screen | [Story Replay & CG Gallery v1.2.2](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Gallery-Build26845264-Online.zip) | [Chinese guide](GalleryMod/使用说明.md) |
 | Use the settings menu to switch between QTE and probability-based attacks during a fight. The change applies on the next attack | [Attack Mode Switch](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-AttackModeSwitch-Build26845264-Online.zip) | [Chinese guide](AttackModeSwitchMod/使用说明.txt) |
 | Expand to 300 slots, with one autosave and 299 manual slots | [SaveSlotUnlimiter v1.25](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-SaveSlotUnlimiter-Build26845264-Online.zip) | [Chinese guide](SaveSlotUnlimiter/README.md) |
 | Get an extra weapon fusion option at bonfires when you have the right materials | [Standalone Bonfire Fusion](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-BonfireFusion-Build26845264-Online.zip) | In the ZIP |
 
-Story replays use separate saves and let you choose the protagonist's appearance first. SaveSlotUnlimiter also supports Build `26705080`. Its installer backs up the previous DLL when upgrading.
+SaveSlotUnlimiter also supports Build `26705080`. Its installer backs up the previous DLL when upgrading.
 
 ### Playable Rivals
 
@@ -83,7 +84,7 @@ $gameRoot = (Read-Host 'Path to the game folder').Trim().Trim('"')
 ./scripts/Build-Releases.ps1 -GameRoot $gameRoot
 ```
 
-By default the script builds seven in-game mod projects and the texture editor, then writes eight installers and `SHA256SUMS.txt` to `dist/`. The save-slot package uses the authorized adapted DLL in this repository. To include the Nailong and standalone Bonfire packages, pass the published manual skin ZIP as `-DragonSkinArchive` and the standalone Bonfire DLL as `-BonfireDll`. The script verifies both inputs by SHA-256.
+By default the script builds six in-game mod projects and the texture editor, then writes seven installers and `SHA256SUMS.txt` to `dist/`. The save-slot package uses the authorized adapted DLL in this repository. To include the Nailong and standalone Bonfire packages, pass the published manual skin ZIP as `-DragonSkinArchive` and the standalone Bonfire DLL as `-BonfireDll`. The script verifies both inputs by SHA-256.
 
 To build only the Cup, use `$gameRoot` from the same PowerShell window.
 
@@ -103,4 +104,4 @@ dotnet run --project ./EnemyIntentMod/tests/Rows/Rows.csproj
 
 Brick made the Cup mod, gallery, F9 Room Retry, Attack Mode Switch, and referee tool. dsh made SaveSlotUnlimiter and gave Brick permission to distribute the adapted DLL.
 
-Death Kumiai developed Annihilated and Flashlight Games published it. The gallery and replays load assets from your local copy of the game. The mods use interop assemblies generated from the local installation. [Annihilated on Steam](https://store.steampowered.com/app/2638080/Annihilated/) · [MelonLoader](https://github.com/LavaGang/MelonLoader)
+Death Kumiai developed Annihilated and Flashlight Games published it. The mods use interop assemblies generated from the local installation. [Annihilated on Steam](https://store.steampowered.com/app/2638080/Annihilated/) · [MelonLoader](https://github.com/LavaGang/MelonLoader)

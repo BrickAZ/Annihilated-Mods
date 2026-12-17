@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-这是《勇者小队全灭了。》（Annihilated）的非官方 Mod 合集。平时玩可以装怪物意图、F9 重打或剧情画廊。办比赛可以用杯赛 Mod 指定通关目标，再用离线裁判台核对成绩。
+这是《勇者小队全灭了。》（Annihilated）的非官方 Mod 合集。平时玩可以装怪物意图和 F9 重打。办比赛可以用杯赛 Mod 指定通关目标，再用离线裁判台核对成绩。
 
 [下载](#下载) · [安装](#下载与安装) · [杯赛与裁判台](#杯赛与裁判台) · [离线修复](#离线前置修复) · [发布记录](https://github.com/BrickAZ/Annihilated-Mods/releases)
 
@@ -10,18 +10,19 @@
 
 这批安装包来自 [v1.0.6](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/v1.0.6)，适用于 Windows 64 位的 Steam Build `26845264`，使用 MelonLoader 0.7.3。各个 Mod 可以按需安装。
 
+> **剧情回放与 CG 画廊已废弃**。本 Mod 已停止维护，旧版安装包仅供存档。卸载时请退出游戏，移除 `Mods/AnnihilatedGallery.dll`。如需保留已缓存的图片，请保留 `UserData/AnnihilatedGallery/`。
+
 ### 日常游玩
 
 | 想做什么 | 下载 | 说明 |
 | --- | --- | --- |
 | 看怪物下一招的单次伤害和攻击次数，悬停查看可用招式 | [怪物意图显示 v0.2.0](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-EnemyIntent-Build26845264-Online.zip) | [用法](EnemyIntentMod/README.zh-CN.md) |
 | 按 F9 回到当前战斗开头 | [F9 重打当前房间](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-RoomRetry-Build26845264-Online.zip) | [用法](RoomRetryMod/使用说明.md) |
-| 从标题界面回看 38 个剧情条目、浏览 597 张 CG | [剧情回放与 CG 画廊 v1.2.2](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Gallery-Build26845264-Online.zip) | [用法](GalleryMod/使用说明.md) |
 | 在普通战斗的设置里切换 QTE 和概率判定，下一次攻击起生效 | [战斗攻击方式切换](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-AttackModeSwitch-Build26845264-Online.zip) | [用法](AttackModeSwitchMod/使用说明.txt) |
 | 扩充到 300 个存档槽，含 1 个自动槽和 299 个手动槽 | [SaveSlotUnlimiter v1.25](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-SaveSlotUnlimiter-Build26845264-Online.zip) | [用法](SaveSlotUnlimiter/README.md) |
 | 有合适的材料时，在火堆多一个固定的武器合成选项 | [独立火堆固定合成](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-BonfireFusion-Build26845264-Online.zip) | 包内说明 |
 
-剧情回放使用独立存档，开始前可选主角外观。存档扩容也支持 Build `26705080`，升级时会先备份旧的同名 DLL。
+存档扩容也支持 Build `26705080`，升级时会先备份旧的同名 DLL。
 
 ### 三名可玩角色
 
@@ -83,7 +84,7 @@ $gameRoot = (Read-Host '游戏文件夹路径').Trim().Trim('"')
 ./scripts/Build-Releases.ps1 -GameRoot $gameRoot
 ```
 
-脚本默认构建七个游戏内 Mod 项目和贴图编辑器，在 `dist/` 生成八个安装包和 `SHA256SUMS.txt`。存档扩容包使用仓库内获授权的适配 DLL。要一起构建奶龙和独立火堆合成包，用 `-DragonSkinArchive` 传入已发布的奶龙手动安装 ZIP，用 `-BonfireDll` 传入已发布的独立火堆合成 DLL。脚本会校验这两个输入的 SHA-256。
+脚本默认构建六个游戏内 Mod 项目和贴图编辑器，在 `dist/` 生成七个安装包和 `SHA256SUMS.txt`。存档扩容包使用仓库内获授权的适配 DLL。要一起构建奶龙和独立火堆合成包，用 `-DragonSkinArchive` 传入已发布的奶龙手动安装 ZIP，用 `-BonfireDll` 传入已发布的独立火堆合成 DLL。脚本会校验这两个输入的 SHA-256。
 
 可以用同一个窗口里的 `$gameRoot` 单独构建杯赛。
 
@@ -103,4 +104,4 @@ dotnet run --project ./EnemyIntentMod/tests/Rows/Rows.csproj
 
 杯赛、画廊、F9 重试、战斗攻击方式切换和裁判台由 Brick 制作。SaveSlotUnlimiter 由 dsh 制作，Brick 负责适配和打包，适配 DLL 经 dsh 许可分发。
 
-原作由 Death Kumiai 开发、Flashlight Games 发行。画廊和剧情回放按索引读取本机游戏素材，Mod 使用从本机游戏生成的互操作程序集。 [Steam 游戏页](https://store.steampowered.com/app/2638080/Annihilated/) · [MelonLoader](https://github.com/LavaGang/MelonLoader)
+原作由 Death Kumiai 开发、Flashlight Games 发行。Mod 使用从本机游戏生成的互操作程序集。 [Steam 游戏页](https://store.steampowered.com/app/2638080/Annihilated/) · [MelonLoader](https://github.com/LavaGang/MelonLoader)

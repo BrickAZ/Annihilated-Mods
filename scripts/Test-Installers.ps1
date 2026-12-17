@@ -64,7 +64,7 @@ function Run-Installer([string]$From, [string]$Target, [string]$Launcher, [bool]
     }
 }
 
-if (!$Package) { $Package = @($payloads.Keys) }
+if (!$Package) { $Package = @($payloads.Keys | Where-Object { $_ -ne 'Gallery' }) }
 $oldCache = $env:ANNIHILATED_INSTALL_CACHE
 $oldPause = $env:ANNIHILATED_INSTALL_NO_PAUSE
 try {
