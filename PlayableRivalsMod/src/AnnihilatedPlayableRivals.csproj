@@ -14,8 +14,14 @@
     <Reference Include="$(Interop)/Assembly-CSharp.dll;$(Interop)/Il2Cppmscorlib.dll;$(Interop)/Il2CppSystem.Core.dll;$(Interop)/Il2CppElringus.Naninovel.Runtime.dll;$(Interop)/UnityEngine.CoreModule.dll;$(Interop)/UnityEngine.UIModule.dll;$(Interop)/UnityEngine.IMGUIModule.dll;$(Interop)/UnityEngine.TextRenderingModule.dll;$(Interop)/UnityEngine.UI.dll;$(Interop)/UnityEngine.ImageConversionModule.dll;$(Interop)/Unity.TextMeshPro.dll;$(Interop)/Unity.InputSystem.dll" Private="false" />
     <Reference Include="$(Loader)/MelonLoader.dll;$(Loader)/0Harmony.dll;$(Loader)/Il2CppInterop.Runtime.dll" Private="false" />
     <EmbeddedResource Include="NativeArt/**/*.png" LogicalName="rivals/%(RecursiveDir)%(Filename).png" />
-
-
+    <EmbeddedResource Include="NativeArt/held/normal-art.json" LogicalName="rivals/held/normal-art.json" />
+    <EmbeddedResource Include="NativeArt/held/predation-art.json" LogicalName="rivals/held/predation-art.json" />
+    <EmbeddedResource Include="NativeArt/held/registered-art.json" LogicalName="rivals/held/registered-art.json" />
+    <EmbeddedResource Include="NativeArt/held/native-sprite-layout.json" LogicalName="rivals/held/native-sprite-layout.json" />
+    <EmbeddedResource Include="NativeArt/held/eating-art.json" LogicalName="rivals/held/eating-art.json" />
+    <Compile Remove="Shared/*.cs" />
+    <Compile Include="Shared/CupLanguage.cs" />
+    <Compile Include="Shared/CompilerAttributes.cs" />
     <EmbeddedResource Include="Art/icons/*.png" LogicalName="rivals/icons/%(Filename).png" />
     <EmbeddedResource Include="Art/select/*.png" LogicalName="rivals/select/%(Filename).png" />
     <EmbeddedResource Include="Art/dot/*.png" LogicalName="rivals/dot/%(Filename).png" />

@@ -7,13 +7,13 @@ using Il2CppNaninovel;
 using Il2CppNaninovel.Commands;
 using MelonLoader;
 
-[assembly: MelonInfo(typeof(PlayableRivals.RivalMod), "Annihilated Playable Rivals", "0.1.16", "Brick")]
+[assembly: MelonInfo(typeof(PlayableRivals.RivalMod), "Annihilated Playable Rivals", "0.1.20", "Brick")]
 
 namespace PlayableRivals;
 
 public sealed partial class RivalMod : MelonMod
 {
-    private const string GameHash = "AB27FAA27ABF2AE18431C1586662C0B4720F7F59DACEAF6399B6B5BB9F2C8E39";
+    private const string GameHash = "04C032C6565DC551798BC889CA877C132C803F8F82D85B538BBC0390AB0A19C6";
     private const string RoleKey = "rivalsSelected";
     private const string FloorKey = "rivalsUnlockedFloor";
     private const string ScriptName = "PlayableRivals";
@@ -46,9 +46,11 @@ public sealed partial class RivalMod : MelonMod
     {
         using var game = File.OpenRead(Path.Combine(AppContext.BaseDirectory, "GameAssembly.dll"));
         using var sha256 = SHA256.Create();
-        if (Convert.ToHexString(sha256.ComputeHash(game)) != GameHash)
+        var catalog = Path.Combine(AppContext.BaseDirectory, "Annihilated_Data", "StreamingAssets", "aa", "catalog.hash");
+        if (Convert.ToHexString(sha256.ComputeHash(game)) != GameHash || !File.Exists(catalog) ||
+            File.ReadAllText(catalog).Trim() != "6d8d095d9b1db94da1068a04d69a0e5f")
         {
-            LoggerInstance.Warning("Playable Rivals requires Steam Build 26845264.");
+            LoggerInstance.Warning("Playable Rivals requires Steam Build 27471082.");
             return;
         }
 
@@ -59,8 +61,13 @@ public sealed partial class RivalMod : MelonMod
             InstallPresentationHook();
             InstallArtHooks();
             InstallLearnedSkillHooks();
+            InstallHeldSoloHooks();
+            InstallHeldSplitHooks();
+            InstallHeldPredationHooks();
+            InstallHeldPresentationHooks();
+            InstallHeldRouteHooks();
             InstallSmokeHooks();
-            LoggerInstance.Msg("Playable Rivals initialized for Steam Build 26845264.");
+            LoggerInstance.Msg("Playable Rivals initialized for Steam Build 27471082.");
         }
         catch (Exception ex)
         {
@@ -88,6 +95,7 @@ public sealed partial class RivalMod : MelonMod
             commandFinish = (Il2CppSystem.Action<Command>)AfterCommand;
             player.add_OnCommandExecutionStart(commandStart);
             player.add_OnCommandExecutionFinish(commandFinish);
+            RegisterScript();
             stateManager = Engine.GetService<IStateManager>()?.TryCast<StateManager>();
             if (stateManager != null)
             {
@@ -98,30 +106,41 @@ public sealed partial class RivalMod : MelonMod
         }
         if (refreshLoadedHand && stateManager?.inFlightLoad != true)
         {
-            refreshLoadedHand = false;
             // Saved choice objects retain their hidden/noninteractive entrance state.
             // Re-enter the native hand builder only at the idle hand, never during an action.
-            if (IsRivalBattle && player.PlaybackSpot.ScriptName == "Battle" && player.PlaybackSpot.LineIndex == 2140)
-                player.Play(player.PlayedScript, 1818);
+            if (IsRivalBattle && player.PlaybackSpot.ScriptName == "Battle" && player.PlaybackSpot.LineIndex == 2141)
+            {
+                refreshLoadedHand = false;
+                var battle = Engine.GetService<IScriptManager>().Cast<ScriptManager>().scriptLoader.GetLoadedOrNull("Battle");
+                if (smokeRoute == "priest") LoggerInstance.Msg($"HELD LOAD REBUILD role={Role} active={IsHeldBattle} turn={Read("turnCharacter")} timing={Read("timing")} battleLoaded={battle != null}");
+                player.Stop();
+                player.Play(battle, 1819);
+            }
+            else if (!IsRivalBattle) refreshLoadedHand = false;
         }
         UpdateArt();
+        UpdateHeldPresentation();
         UpdateBattleFeedback();
         UpdateSmoke();
     }
 
     private void OnGameLoaded(GameSaveLoadArgs args)
     {
+        if (smokeRoute == "priest") LoggerInstance.Msg($"HELD LOAD CALLBACK role={Role} active={IsHeldBattle} spot={player?.PlaybackSpot.ScriptName}:{player?.PlaybackSpot.LineIndex}");
         ClearBattleFeedback();
         RestoreOutcastMilestone();
         if (BattleRival == Rival.Villainess && !Flag("battleWarriorDestroyModeCommitted"))
             ClearWarriorCombatState();
         RepairFinaleArmor();
+        RestoreHeldAfterLoad();
         refreshLoadedHand = true;
     }
 
     public override void OnDeinitializeMelon()
     {
         if (!Engine.Initialized) return;
+        heldCharacterArt?.Dispose();
+        heldUiArt?.Dispose();
         if (stateManager != null && gameLoadFinish != null)
             stateManager.OnGameLoadFinished -= gameLoadFinish;
         if (player != null && commandStart != null && commandFinish != null)
@@ -136,7 +155,13 @@ public sealed partial class RivalMod : MelonMod
         try
         {
             var spot = command.PlaybackSpot;
-            if (smokeRobbery && spot.ScriptName == "Action" && spot.LineIndex == 1699 &&
+            HandleHeldSoloCommand(command, spot.ScriptName, spot.LineIndex);
+            HandleHeldSplit(command, spot.ScriptName, spot.LineIndex);
+            HandleHeldPredation(command, spot.ScriptName, spot.LineIndex);
+            HandleHeldPresentation(command, spot.ScriptName, spot.LineIndex);
+            HandleHeldRoute(command);
+            CaptureHeldPendingSave(spot.ScriptName, spot.LineIndex);
+            if (smokeRobbery && spot.ScriptName == "Action" && spot.LineIndex == 1705 &&
                 Number("rivalsCommittedCard") == (int)Card.Steal)
                 smokePreparationHealed = true;
             if (spot.ScriptName == "Opening3")
@@ -148,12 +173,12 @@ public sealed partial class RivalMod : MelonMod
                 }
                 ObserveOpening(spot.LineIndex);
             }
-            if (spot.ScriptName == "Battle" && spot.LineIndex == 1903)
+            if (spot.ScriptName == "Battle" && spot.LineIndex == 1904)
             {
                 RouteBattleHand(command.Cast<Goto>());
                 return;
             }
-            if (spot.ScriptName == "Battle" && spot.LineIndex == 3526)
+            if (spot.ScriptName == "Battle" && spot.LineIndex == 3527)
             {
                 RouteDollTurnEnd(command.Cast<Gosub>());
                 return;
@@ -163,7 +188,7 @@ public sealed partial class RivalMod : MelonMod
                 Write("rivalsCardAllowed", CanCommitRivalCard() ? 1 : 0);
                 return;
             }
-            if (spot.ScriptName == "Battle" && spot.LineIndex == 2286 &&
+            if (spot.ScriptName == "Battle" && spot.LineIndex == 2287 &&
                 TryCard(Number("selectCommand"), out _) && !CanCommitRivalCard())
             {
                 // Saved 0.1.0 choice buttons can still jump straight to PlayerAttack.
@@ -185,9 +210,10 @@ public sealed partial class RivalMod : MelonMod
         {
             var spot = command.PlaybackSpot;
             RestoreCommand(command);
-            if (spot.ScriptName == "Battle" && spot.LineIndex == 2074 && BattleRival == Rival.Villainess)
+            AfterHeldSplit(command, spot.ScriptName, spot.LineIndex);
+            if (spot.ScriptName == "Battle" && spot.LineIndex == 2075 && BattleRival == Rival.Villainess)
                 ClearWarriorCombatState();
-            if (Role != Rival.None && spot.ScriptName == "Action" && spot.LineIndex == 958)
+            if (Role != Rival.None && spot.ScriptName == "Action" && spot.LineIndex == 962)
                 OnAttackContact();
         }
         catch (Exception ex) { ReportCommandError(command, ex); }

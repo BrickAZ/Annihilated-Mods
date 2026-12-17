@@ -49,3 +49,4 @@ foreach (var dot in new[] { "fire", "poison", "pain", "spike", "spiritBomb", "bo
 foreach (var direct in new[] { "", "attack", "rangeAttack", "killAttack" })
     Check(RivalRules.IsDirectDamageType(direct), "Direct included: " + direct);
 Console.WriteLine("Outcast cap checks passed");
+HeldChecks.Run();

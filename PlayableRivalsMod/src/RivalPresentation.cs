@@ -38,7 +38,7 @@ public sealed partial class RivalMod
             }
             return;
         }
-        if (card is Card.Love or Card.Codex or Card.CodexWeapon && __instance.itemDescriptionTextMesh != null)
+        if ((card is Card.Love or Card.Codex or Card.CodexWeapon || IsHeldCard(card)) && __instance.itemDescriptionTextMesh != null)
             mod.EnsureTargetSprites(__instance.itemDescriptionTextMesh.spriteAsset ?? TMP_Settings.defaultSpriteAsset);
         var presentation = mod.BuildRivalPresentation(card, __0, __1);
         if (__instance.itemDescriptionTextMesh != null)
@@ -55,6 +55,7 @@ public sealed partial class RivalMod
             Rival.Outcast => __instance.HeroCardSprite,
             Rival.Villainess => __instance.WarriorCardSprite,
             Rival.Dropout => __instance.MageCardSprite,
+            Rival.Held => __instance.PriestCardSprite,
             _ => null
         };
         if (__instance.CardImage != null && frame != null) __instance.CardImage.sprite = frame;
@@ -82,7 +83,7 @@ public sealed partial class RivalMod
         string name = CardName(card);
         string compact = ApplyRivalTargetArt(native.Description ?? "", card);
         string rules = ExtraCardRules(card);
-        compact = UsesModAction(card) ? AppendCardText(rules, compact) : AppendCardText(compact, rules);
+        compact = UsesModAction(card) || card == Card.HeldSplit ? AppendCardText(rules, compact) : AppendCardText(compact, rules);
         var contents = new Tooltips();
         if (card is Card.Sword or Card.Dagger && OutcastDamageLimited)
         {
@@ -98,7 +99,7 @@ public sealed partial class RivalMod
             string availability = SkillAvailability(card, skill);
             if (availability.Length > 0)
                 compact = AppendCardText(compact, FormatUnavailable(availability));
-            else if (IsRivalBattle && skill.Cooldown > 0)
+            else if (IsRivalBattle && skill.Cooldown > 0 && !IsHeldCard(card))
                 compact = AppendCardText(compact, $"使用后冷却 {skill.Cooldown} 回合");
             if (!IsRivalBattle && card is Card.Love or Card.Steal)
                 compact = FitPreviewCooldown(compact, card);
@@ -133,6 +134,9 @@ public sealed partial class RivalMod
     private string SkillAvailability(Card card, Skill skill)
     {
         if (!IsRivalBattle) return "";
+        if (card == Card.HeldSplit && Number("partnerHealth") <= HeldRules.SplitCost(Number("partnerMaxHealth"))) return "生命不足，无法分裂";
+        if (card == Card.HeldPredation && !CanCommitHeldCard(card)) return "本轮不可切换，须经过敌方阶段";
+        if (IsHeldCard(card)) return ""; // The native cooldown effect describes Held's remaining wait.
         int last = LastUsed(card);
         if (last > 0 && skill.Cooldown < 0) return "本场已用";
         if (card == Card.Armor && ArmorLockedInFinale)
@@ -179,6 +183,9 @@ public sealed partial class RivalMod
             Card.Doll => $"召唤 {Amount()} HP 的傀儡<BR>下回合起每轮攻击<BR>最多攻击 3 次",
             Card.Barrier => $"召唤 {Amount()} HP 的屏障<BR>自带 {(stats.Mag + 1) / 2} 点格挡<BR>替全队挡伤，最多两轮",
             Card.Armor => "魔力清零，改用物攻",
+            Card.HeldSplit => $"消耗 {HeldRules.SplitCost(stats.Hp)} HP<BR>召唤 {HeldRules.PieceHp(stats.Hp)} HP 的分裂体<BR>击杀：回血、获得力量",
+            Card.HeldActivation => "力量持续至战斗结束",
+            Card.HeldPredation => HeldPredation ? "恢复普通形态" : "受到的直接伤害增加 50%<BR>吞噬分裂体额外回复<BR>最大 HP 的 10%",
             _ => ""
         };
     }
@@ -204,6 +211,7 @@ public sealed partial class RivalMod
         Card.Sword or Card.Dagger or Card.Steal or Card.Switch or Card.Enchant or Card.Fire or Card.Freeze or Card.Thunder or Card.Poison => Rival.Outcast,
         Card.Thread or Card.Love or Card.Dominate or Card.Doll => Rival.Villainess,
         Card.CodexWeapon or Card.Punch or Card.Codex or Card.Barrier or Card.Armor => Rival.Dropout,
+        Card.HeldSword or Card.HeldEating or Card.HeldSplit or Card.HeldActivation or Card.HeldPredation => Rival.Held,
         _ => throw new ArgumentOutOfRangeException(nameof(card))
     };
 
@@ -218,6 +226,11 @@ public sealed partial class RivalMod
         Card.Doll => "傀儡登场带 1 层掩护，从下一回合起每轮攻击一次。伤害为技巧除以 3 后向上取整，最多攻击 3 次。",
         Card.Barrier => "屏障替全队承伤，最多覆盖接下来的两个敌方行动阶段。打穿后，剩余伤害由原目标承受。",
         Card.Armor => "覆甲后本场魔力清零，专武切换为单段物理攻击。",
+        Card.HeldSplit => "消耗当前最大 HP 的 20%（向上取整），当前 HP 必须严格高于消耗。分裂体 HP 为创建时最大 HP 的 5%（向上取整），不行动，无经验、掉落和共享伤害。赫德直接击杀自己的分裂体视为吞噬，回复创建消耗的 75%，并获得 2＋⌊等级／5⌋ 力量，持续本场且可累加。普通吸血与吞噬回血合计不超过创建消耗；捕食形态额外回复击杀时最大 HP 的 10%，不占这个上限。",
+        Card.HeldSword => "使用原版赝品之剑的破防与攻击效果。普通态和捕食形态都必须先破防，再命中原版夺取区域；保留原版的物品、阶段和次数限制。",
+        Card.HeldEating => "没有冷却，从第一回合起即可使用；仍消耗正常行动。伤害与吸血按原版捕食结算。赫德直接击杀自己的分裂体时触发吞噬奖励。",
+        Card.HeldPredation => "切换捕食形态，每轮最多免费切换一次。开启后必须经过一个敌方阶段才能关闭。敌方直接伤害在防御结算后增加 50%，逐段向上取整；分裂消耗和持续伤害不增加。亲自击杀分裂体时，额外回复击杀时最大 HP 的 10%。",
+        Card.HeldActivation => "回复 6＋⌈等级×0.6⌉ HP；获得 3＋⌊等级／5⌋ 专注和 1＋⌊等级／10⌋ 力量。力量在本场累加，专注按原版规则消耗；满血仍可施放。",
         _ => ""
     };
 }

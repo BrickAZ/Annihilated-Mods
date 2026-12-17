@@ -8,29 +8,32 @@
 
 ## 下载
 
-这批安装包来自 [v1.0.6](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/v1.0.6)，适用于 Windows 64 位的 Steam Build `26845264`，使用 MelonLoader 0.7.3。各个 Mod 可以按需安装。
+[v1.0.7](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/v1.0.7) · Windows x64 · Steam Build `27471082` · MelonLoader 0.7.3
+
+| 一键安装包 | 更新内容 | 说明 |
+| --- | --- | --- |
+| [四名可玩角色 v0.1.20](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-PlayableRivals-Build27471082-Online.zip) | 修复新版战斗、吸血判定和最终首领流程。赫德每轮一次基础行动。 | [用法](PlayableRivalsMod/README.zh-CN.md) |
+| [杯赛 v0.5.6](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-Cup-Build27471082-Online.zip) | 更新开局、战斗和成绩核验。包内含 F9 重试与新版裁判台。 | [用法](CupMod/INSTALL.md) |
+| [僧侣猫耳 v0.1.6](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-PriestCatEars-Build27471082-Online.zip) | 为僧侣的剧情立绘和战斗动作添加猫耳，保留原来的造型。 | [用法](PriestCatEarsMod/README.md) |
+| [剧情自动跳战 v1.0.1](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-StorySkip-Build27471082-Online.zip) | **可选**。自动跳过剧情模式的战斗。想正常战斗时请勿安装。 | [用法](StorySkipMod/README.md) |
+| [存档扩容 v1.25](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-SaveSlotUnlimiter-Build27471082-Online.zip) | 更新安装器。DLL 未变，已安装 v1.25 适配版的玩家无需重装。 | [用法](SaveSlotUnlimiter/README.md) |
+
+[离线裁判台](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Cup-Referee.html) · [SHA-256](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/SHA256SUMS.txt)
+
+四名角色在序章的勇者、战士、魔法师、僧侣位置选择，依次为放逐者、反派千金、落选者、赫德。建议新开存档。新版游戏限制战斗中手动存档，请在战斗外存档。
 
 > **剧情回放与 CG 画廊已废弃**。本 Mod 已停止维护，旧版安装包仅供存档。卸载时请退出游戏，移除 `Mods/AnnihilatedGallery.dll`。如需保留已缓存的图片，请保留 `UserData/AnnihilatedGallery/`。
 
-### 日常游玩
+### 早期发布与资料
 
-| 想做什么 | 下载 | 说明 |
+以下为早期发布的下载链接，适用版本请查看各包说明。
+
+| 功能 | 下载 | 说明 |
 | --- | --- | --- |
 | 看怪物下一招的单次伤害和攻击次数，悬停查看可用招式 | [怪物意图显示 v0.2.0](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-EnemyIntent-Build26845264-Online.zip) | [用法](EnemyIntentMod/README.zh-CN.md) |
 | 按 F9 回到当前战斗开头 | [F9 重打当前房间](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-RoomRetry-Build26845264-Online.zip) | [用法](RoomRetryMod/使用说明.md) |
 | 在普通战斗的设置里切换 QTE 和概率判定，下一次攻击起生效 | [战斗攻击方式切换](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-AttackModeSwitch-Build26845264-Online.zip) | [用法](AttackModeSwitchMod/使用说明.txt) |
-| 扩充到 300 个存档槽，含 1 个自动槽和 299 个手动槽 | [SaveSlotUnlimiter v1.25](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-SaveSlotUnlimiter-Build26845264-Online.zip) | [用法](SaveSlotUnlimiter/README.md) |
 | 有合适的材料时，在火堆多一个固定的武器合成选项 | [独立火堆固定合成](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-BonfireFusion-Build26845264-Online.zip) | 包内说明 |
-
-存档扩容也支持 Build `26705080`，升级时会先备份旧的同名 DLL。
-
-### 三名可玩角色
-
-将勇者、战士、魔法师三个同伴槽位替换为放逐者、反派千金、落选者，提供专属武器、随楼层解锁的主动技能、头像与战斗美术。v0.1.16 加入放逐者的直接伤害合计 30 点上限，击败赫德夺舍的士兵后解除。
-
-[下载三名可玩角色 v0.1.16](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/playable-rivals-v0.1.16) · [中文说明](PlayableRivalsMod/README.zh-CN.md) · [English guide](PlayableRivalsMod/README.md)
-
-推荐下载[三人角色一键安装包](https://github.com/BrickAZ/Annihilated-Mods/releases/download/playable-rivals-v0.1.16/Annihilated-PlayableRivals-v0.1.16-Build26845264-Online.zip)，完整解压后双击 `一键安装.cmd`，自动安装缺失前置并备份旧 DLL，再开新存档选人。适用 Steam Build `26845264`；同一 Release 中也保留手动 DLL 包。
 
 ### PNG 换皮 Mod 与贴图编辑器
 
@@ -38,16 +41,7 @@
 - 单独打开编辑器并选好游戏目录后，它会补齐缺少的换皮 Mod 和前置。预览和导出原图时需要本机已有的美术资源目录。 [贴图编辑器 v1.1.2（独立 EXE）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/AnnihilatedTextureEditor-v1.1.2.exe) · [使用说明](TextureOverrideMod/README.md)
 - 想直接换成奶龙，用这个包替换龙的立绘和龙之眼图标。 [奶龙换皮（ZIP）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-DragonSkin-Build26845264-Installer2-Online.zip)
 
-### 杯赛、攻略与资料
-
-| 想做什么 | 下载 |
-| --- | --- |
-| 按统一规则比赛，目标可以是一个结局或 Boss | [杯赛 v0.5.5（ZIP）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Cup-Build26845264-Online.zip) |
-| 离线核对成绩，导出暂定排名 | [离线裁判台（HTML）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Cup-Referee.html) |
-| 查剧情分支和结局条件 | [全路线与结局攻略（简中 HTML）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Route-Guide-zh-CN.html) |
-| 查询本次更新的美术资源条目 | [美术资源索引（CSV）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Art-Index-Build26845264.csv) |
-
-[附件 SHA-256](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/SHA256SUMS.txt)
+[全路线与结局攻略（简中 HTML）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Route-Guide-zh-CN.html) · [美术资源索引（CSV）](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Art-Index-Build26845264.csv)
 
 ## 下载与安装
 
@@ -84,7 +78,7 @@ $gameRoot = (Read-Host '游戏文件夹路径').Trim().Trim('"')
 ./scripts/Build-Releases.ps1 -GameRoot $gameRoot
 ```
 
-脚本默认构建六个游戏内 Mod 项目和贴图编辑器，在 `dist/` 生成七个安装包和 `SHA256SUMS.txt`。存档扩容包使用仓库内获授权的适配 DLL。要一起构建奶龙和独立火堆合成包，用 `-DragonSkinArchive` 传入已发布的奶龙手动安装 ZIP，用 `-BonfireDll` 传入已发布的独立火堆合成 DLL。脚本会校验这两个输入的 SHA-256。
+默认在 `dist/` 生成上方五个安装包及 `SHA256SUMS.txt`。杯赛包内含 F9 重试和离线裁判台。其他单独的项目可用 `-Package` 指定。存档扩容包使用仓库内获授权的适配 DLL。要一起构建奶龙和独立火堆合成包，用 `-DragonSkinArchive` 传入已发布的奶龙手动安装 ZIP，用 `-BonfireDll` 传入已发布的独立火堆合成 DLL。脚本会校验这两个输入的 SHA-256。
 
 可以用同一个窗口里的 `$gameRoot` 单独构建杯赛。
 
@@ -92,12 +86,13 @@ $gameRoot = (Read-Host '游戏文件夹路径').Trim().Trim('"')
 dotnet build ./CupMod/AnnihilatedCup.csproj -c Release "-p:GameRoot=$gameRoot"
 ```
 
-三组逻辑检查可在没有游戏的环境中运行，GitHub Actions 也会自动执行。
+四组逻辑检查可在没有游戏的环境中运行，GitHub Actions 也会自动执行。
 
 ```powershell
 dotnet run --project ./CupMod/Checks/Checks.csproj
 dotnet run --project ./RoomRetryMod/tests/RoomRetry.Tests.csproj
 dotnet run --project ./EnemyIntentMod/tests/Rows/Rows.csproj
+dotnet run --project ./PlayableRivalsMod/Checks/Checks.csproj
 ```
 
 ## 制作与依赖

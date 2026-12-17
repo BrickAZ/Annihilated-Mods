@@ -23,13 +23,13 @@ public sealed partial class RivalMod
         if (script == "Battle")
         {
             // This is the native Win entry, after the complete multi-phase boss battle.
-            if (line == 5208 && Read("battleTarget") == "slime") Write(CapUnlockedKey, 1);
+            if (line == 5210 && Read("battleTarget") == "slime") Write(CapUnlockedKey, 1);
             // Reset once per committed weapon use, never per target, hit, QTE or add-action.
-            if (line == 2319) Write(CapSpentKey, 0);
-            if (line is 47 or 4977) Write(CapSpentKey, 0);
+            if (line == 2320) Write(CapSpentKey, 0);
+            if (line is 48 or 4978) Write(CapSpentKey, 0);
         }
         if (script != "Action" || !IsLimitedOutcastHit) return;
-        if (line == 955)
+        if (line == 959)
         {
             // Native critical/steal multipliers, protection and block have already resolved.
             // Clamp before sanity damage, HP subtraction, feedback and damage-derived effects.
@@ -39,9 +39,9 @@ public sealed partial class RivalMod
         }
         // Native successful robbery also executes a surviving ordinary enemy after Damage.
         // Keep the stolen item and its other effects, but prohibit this second HP write.
-        if (line is 1343 or 1453)
+        if (line is 1348 or 1458)
             OverrideCondition(command, "false");
-        if (line is 1340 or 1451)
+        if (line is 1345 or 1456)
         {
             var set = command.Cast<SetCustomVariable>();
             var original = set.Expression;

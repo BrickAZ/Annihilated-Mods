@@ -1,0 +1,4622 @@
+[
+  {
+    "look": 1,
+    "state": "wait1",
+    "key": "player1_attack_wait1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      262.0761,
+      7.0761204,
+      256.84778,
+      492.9239
+    ],
+    "textureOffset": [
+      262.0761,
+      7.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "prepare1",
+    "key": "player1_attack_prepare1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      291.02676,
+      13.051316,
+      387.89713,
+      481.87256
+    ],
+    "textureOffset": [
+      291.02676,
+      13.051316
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "prepare2",
+    "key": "player1_attack_prepare2",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      81.04291,
+      10.07612,
+      768.9571,
+      488.88098
+    ],
+    "textureOffset": [
+      81.04291,
+      10.07612
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "attack1",
+    "key": "player1_attack_attack1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      58.076122,
+      10.07612,
+      780.8478,
+      477.84778
+    ],
+    "textureOffset": [
+      58.076122,
+      10.07612
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "attack2",
+    "key": "player1_attack_attack2",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      0,
+      7.0761204,
+      655.9523,
+      492.9239
+    ],
+    "textureOffset": [
+      0,
+      7.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "heal1",
+    "key": "player1_attack_heal1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      279.0761,
+      0.026750982,
+      278.89716,
+      499.97324
+    ],
+    "textureOffset": [
+      279.0761,
+      0.026750982
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "shot1",
+    "key": "player1_attack_shot1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      500.02676,
+      48.012913,
+      404.9219,
+      645.9357
+    ],
+    "textureOffset": [
+      500.02676,
+      48.012913
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "throw1",
+    "key": "player1_attack_throw1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      389.02676,
+      53.016514,
+      879.92554,
+      900.94055
+    ],
+    "textureOffset": [
+      389.02676,
+      53.016514
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "stepFront",
+    "key": "Naninovel/Characters/MiniMe1/stepFront",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      112.051315,
+      14.07612,
+      497.92194,
+      425.89713
+    ],
+    "textureOffset": [
+      112.051315,
+      14.07612
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "stepBack",
+    "key": "Naninovel/Characters/MiniMe1/stepBack",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      279.0761,
+      20.02675,
+      354.85803,
+      460.89713
+    ],
+    "textureOffset": [
+      279.0761,
+      20.02675
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "guwa",
+    "key": "Naninovel/Characters/MiniMe1/guwa",
+    "rect": [
+      0,
+      0,
+      850,
+      511
+    ],
+    "textureRect": [
+      130.01112,
+      8.012913,
+      472.95264,
+      483.96033
+    ],
+    "textureOffset": [
+      130.01112,
+      8.012913
+    ],
+    "pivot": [
+      425,
+      255.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      511
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "taore",
+    "key": "Naninovel/Characters/MiniMe1/taore",
+    "rect": [
+      0,
+      0,
+      850,
+      511
+    ],
+    "textureRect": [
+      127.07612,
+      0,
+      625.8478,
+      511
+    ],
+    "textureOffset": [
+      127.07612,
+      0
+    ],
+    "pivot": [
+      425,
+      255.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      511
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "magicCharge1",
+    "key": "player1_attack_magicCharge1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      140,
+      3.0761204,
+      516.9523,
+      477.88098
+    ],
+    "textureOffset": [
+      140,
+      3.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "magicUse1",
+    "key": "player1_attack_magicUse1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      176.05972,
+      6.0761204,
+      497.86417,
+      493.9239
+    ],
+    "textureOffset": [
+      176.05972,
+      6.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillAprepare1",
+    "key": "player1_attack_skillAprepare1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      265.0129,
+      3.0761204,
+      580.9673,
+      494.88098
+    ],
+    "textureOffset": [
+      265.0129,
+      3.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillAattack1",
+    "key": "player1_attack_skillAattack1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      9.07612,
+      5.0761204,
+      622.8575,
+      494.9239
+    ],
+    "textureOffset": [
+      9.07612,
+      5.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillDa1",
+    "key": "player1_attack_skillDa1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      936.0761,
+      86.139404,
+      840.8477,
+      490.7845
+    ],
+    "textureOffset": [
+      936.0761,
+      86.139404
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillDb1",
+    "key": "player1_attack_skillDb1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      1113.0267,
+      42.076122,
+      765.8971,
+      610.8478
+    ],
+    "textureOffset": [
+      1113.0267,
+      42.076122
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillDc1",
+    "key": "player1_attack_skillDc1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      1457.0762,
+      290.0761,
+      673.84766,
+      696.89716
+    ],
+    "textureOffset": [
+      1457.0762,
+      290.0761
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillDd1",
+    "key": "player1_attack_skillDd1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      1310.0762,
+      872.02673,
+      816.897,
+      457.94653
+    ],
+    "textureOffset": [
+      1310.0762,
+      872.02673
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillDe1",
+    "key": "player1_attack_skillDe1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      573.0761,
+      537.02673,
+      929.8809,
+      612.94653
+    ],
+    "textureOffset": [
+      573.0761,
+      537.02673
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "skillDf1",
+    "key": "player1_attack_skillDf1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      135.04291,
+      29.02675,
+      529.9236,
+      854.89716
+    ],
+    "textureOffset": [
+      135.04291,
+      29.02675
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "dollThreadPrepare1",
+    "key": "player1_attack_dollThreadPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      503.0429,
+      50.063896,
+      437.88098,
+      447.8998
+    ],
+    "textureOffset": [
+      503.0429,
+      50.063896
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "dollThreadAttack1",
+    "key": "player1_attack_dollThreadAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      469.02676,
+      48.026752,
+      493.89713,
+      493.89713
+    ],
+    "textureOffset": [
+      469.02676,
+      48.026752
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "warriorHandPrepare1",
+    "key": "player1_attack_warriorHandPrepare1",
+    "rect": [
+      0,
+      0,
+      830,
+      1155
+    ],
+    "textureRect": [
+      6.0610147,
+      6.0761204,
+      573.89606,
+      650.8478
+    ],
+    "textureOffset": [
+      6.0610147,
+      6.0761204
+    ],
+    "pivot": [
+      415,
+      577.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      830,
+      1155
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "warriorHandCharge1",
+    "key": "player1_attack_warriorHandCharge1",
+    "rect": [
+      0,
+      0,
+      830,
+      1155
+    ],
+    "textureRect": [
+      318.02676,
+      482.05133,
+      505.93698,
+      666.9057
+    ],
+    "textureOffset": [
+      318.02676,
+      482.05133
+    ],
+    "pivot": [
+      415,
+      577.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      830,
+      1155
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "greatSwordPrepare1",
+    "key": "player1_attack_greatSwordPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      457.0429,
+      22.02675,
+      359.88098,
+      581.89716
+    ],
+    "textureOffset": [
+      457.0429,
+      22.02675
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "greatSwordAttack1",
+    "key": "player1_attack_greatSwordAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      433.0429,
+      82.00193,
+      395.93036,
+      685.9851
+    ],
+    "textureOffset": [
+      433.0429,
+      82.00193
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "breakPrepare1",
+    "key": "player1_attack_breakPrepare1",
+    "rect": [
+      0,
+      0,
+      1236,
+      664
+    ],
+    "textureRect": [
+      447.00403,
+      7.0610147,
+      588.96924,
+      511.91226
+    ],
+    "textureOffset": [
+      447.00403,
+      7.0610147
+    ],
+    "pivot": [
+      618,
+      332
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1236,
+      664
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "breakAttack1",
+    "key": "player1_attack_breakAttack1",
+    "rect": [
+      0,
+      0,
+      1236,
+      664
+    ],
+    "textureRect": [
+      195.07613,
+      7.0429077,
+      869.8477,
+      547.93036
+    ],
+    "textureOffset": [
+      195.07613,
+      7.0429077
+    ],
+    "pivot": [
+      618,
+      332
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1236,
+      664
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "axePrepare1",
+    "key": "player1_attack_axePrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      503.0761,
+      13.068656,
+      336.84778,
+      496.85522
+    ],
+    "textureOffset": [
+      503.0761,
+      13.068656
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "axeAttack1",
+    "key": "player1_attack_axeAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      426.02676,
+      14.026751,
+      579.8971,
+      480.89713
+    ],
+    "textureOffset": [
+      426.02676,
+      14.026751
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "hammerPrepare1",
+    "key": "player1_attack_hammerPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      347.0363,
+      17.07612,
+      502.93173,
+      593.8478
+    ],
+    "textureOffset": [
+      347.0363,
+      17.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "hammerAttack1",
+    "key": "player1_attack_hammerAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      213.06586,
+      136.07613,
+      632.85803,
+      719.88763
+    ],
+    "textureOffset": [
+      213.06586,
+      136.07613
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "spearPrepare1",
+    "key": "player1_attack_spearPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      463.0429,
+      0.05131668,
+      383.93036,
+      640.85
+    ],
+    "textureOffset": [
+      463.0429,
+      0.05131668
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "spearAttack1",
+    "key": "player1_attack_spearAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      458.0761,
+      38.026752,
+      421.84778,
+      921.89716
+    ],
+    "textureOffset": [
+      458.0761,
+      38.026752
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "scytheOrBigPrepare1",
+    "key": "player1_attack_scytheOrBigPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      344.0761,
+      5.0761204,
+      513.90955,
+      551.89716
+    ],
+    "textureOffset": [
+      344.0761,
+      5.0761204
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "scytheOrBigAttack1",
+    "key": "player1_attack_scytheOrBigAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      394.0761,
+      20.02675,
+      745.8477,
+      698.937
+    ],
+    "textureOffset": [
+      394.0761,
+      20.02675
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "daggerPrepare1",
+    "key": "player1_attack_daggerPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      468.02676,
+      16.07612,
+      526.8971,
+      470.84778
+    ],
+    "textureOffset": [
+      468.02676,
+      16.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "daggerAttack1",
+    "key": "player1_attack_daggerAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      509.0129,
+      17.02675,
+      317.91098,
+      661.89716
+    ],
+    "textureOffset": [
+      509.0129,
+      17.02675
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "spikeBladePrepare1",
+    "key": "player1_attack_spikeBladePrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      493.0761,
+      27.012913,
+      324.89716,
+      705.91095
+    ],
+    "textureOffset": [
+      493.0761,
+      27.012913
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "spikeBladeAttack1",
+    "key": "player1_attack_spikeBladeAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      486.0761,
+      28.07612,
+      320.88098,
+      864.8478
+    ],
+    "textureOffset": [
+      486.0761,
+      28.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "guard1",
+    "key": "player1_attack_guard1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      453.02676,
+      53.076122,
+      654.8971,
+      521.8478
+    ],
+    "textureOffset": [
+      453.02676,
+      53.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "guardAttack1",
+    "key": "player1_attack_guardAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      453.02676,
+      53.076122,
+      654.8971,
+      521.8478
+    ],
+    "textureOffset": [
+      453.02676,
+      53.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "magiaTaktPrepare1",
+    "key": "player1_attack_magiaTaktPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      461.0761,
+      45.026752,
+      396.87616,
+      485.9465
+    ],
+    "textureOffset": [
+      461.0761,
+      45.026752
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "magiaTaktAttack1",
+    "key": "player1_attack_magiaTaktAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      453.05637,
+      58.012913,
+      325.90738,
+      671.91095
+    ],
+    "textureOffset": [
+      453.05637,
+      58.012913
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "whipPrepare1",
+    "key": "player1_attack_whipPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      410.0761,
+      4.0129128,
+      484.89716,
+      529.9508
+    ],
+    "textureOffset": [
+      410.0761,
+      4.0129128
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "whipAttack1",
+    "key": "player1_attack_whipAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      198.01733,
+      41.042908,
+      1115.9559,
+      647.8355
+    ],
+    "textureOffset": [
+      198.01733,
+      41.042908
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "destructionMagicSwordPrepare1",
+    "key": "player1_attack_destructionMagicSwordPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      429.02676,
+      49.076122,
+      533.8971,
+      484.87256
+    ],
+    "textureOffset": [
+      429.02676,
+      49.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "destructionMagicSwordAttack1",
+    "key": "player1_attack_destructionMagicSwordAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      335.0761,
+      50.026752,
+      898.88763,
+      648.89716
+    ],
+    "textureOffset": [
+      335.0761,
+      50.026752
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "comboClubPrepare1",
+    "key": "player1_attack_comboClubPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      476.00885,
+      10.026751,
+      367.91504,
+      557.89716
+    ],
+    "textureOffset": [
+      476.00885,
+      10.026751
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "comboClubAttack1",
+    "key": "player1_attack_comboClubAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      467.0761,
+      4.0761204,
+      539.8478,
+      642.89716
+    ],
+    "textureOffset": [
+      467.0761,
+      4.0761204
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "comboClubAttack2",
+    "key": "player1_attack_comboClubAttack2",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      362.0129,
+      11.07612,
+      549.911,
+      612.8478
+    ],
+    "textureOffset": [
+      362.0129,
+      11.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "comboClubAttack3",
+    "key": "player1_attack_comboClubAttack3",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      448.0129,
+      8.07612,
+      679.9109,
+      547.91095
+    ],
+    "textureOffset": [
+      448.0129,
+      8.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 1,
+    "state": "comboClubAttack4",
+    "key": "player1_attack_comboClubAttack4",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      286.0761,
+      9.07612,
+      626.89716,
+      512.87616
+    ],
+    "textureOffset": [
+      286.0761,
+      9.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "wait1",
+    "key": "player2_attack_wait1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      263.0761,
+      2.042908,
+      263.89716,
+      496.88098
+    ],
+    "textureOffset": [
+      263.0761,
+      2.042908
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "prepare1",
+    "key": "player2_attack_prepare1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      275.05414,
+      0,
+      383.91913,
+      460.9239
+    ],
+    "textureOffset": [
+      275.05414,
+      0
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "prepare2",
+    "key": "player2_attack_prepare2",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      157.02675,
+      9.07612,
+      464.94653,
+      460.89713
+    ],
+    "textureOffset": [
+      157.02675,
+      9.07612
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "attack1",
+    "key": "player2_attack_attack1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      13.07612,
+      0.026750982,
+      662.88763,
+      468.89713
+    ],
+    "textureOffset": [
+      13.07612,
+      0.026750982
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "attack2",
+    "key": "player2_attack_attack2",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      133.04291,
+      12.026751,
+      539.93036,
+      439.94647
+    ],
+    "textureOffset": [
+      133.04291,
+      12.026751
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "heal1",
+    "key": "player2_attack_heal1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      223.02675,
+      0,
+      322.94653,
+      500
+    ],
+    "textureOffset": [
+      223.02675,
+      0
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "shot1",
+    "key": "player2_attack_shot1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      510.0761,
+      48.026752,
+      394.87256,
+      645.92194
+    ],
+    "textureOffset": [
+      510.0761,
+      48.026752
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "throw1",
+    "key": "player2_attack_throw1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      389.02676,
+      53.076122,
+      408.93033,
+      547.86566
+    ],
+    "textureOffset": [
+      389.02676,
+      53.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "stepFront",
+    "key": "Naninovel/Characters/MiniMe2/stepFront",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      104.01291,
+      5,
+      501.96732,
+      481.97324
+    ],
+    "textureOffset": [
+      104.01291,
+      5
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "stepBack",
+    "key": "Naninovel/Characters/MiniMe2/stepBack",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      265.02676,
+      0.026750982,
+      385.9603,
+      498.89713
+    ],
+    "textureOffset": [
+      265.02676,
+      0.026750982
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "guwa",
+    "key": "Naninovel/Characters/MiniMe2/guwa",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      139.01112,
+      5.0761204,
+      472.95264,
+      477.89713
+    ],
+    "textureOffset": [
+      139.01112,
+      5.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "taore",
+    "key": "Naninovel/Characters/MiniMe2/taore",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      136.07613,
+      3.0761204,
+      453.84778,
+      187.88097
+    ],
+    "textureOffset": [
+      136.07613,
+      3.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "magicCharge1",
+    "key": "player2_attack_magicCharge1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      141,
+      1.042908,
+      535.9523,
+      495.91418
+    ],
+    "textureOffset": [
+      141,
+      1.042908
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "magicUse1",
+    "key": "player2_attack_magicUse1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      178.07613,
+      0,
+      548.8478,
+      500
+    ],
+    "textureOffset": [
+      178.07613,
+      0
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillAprepare1",
+    "key": "player2_attack_skillAprepare1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      265.0129,
+      3.0761204,
+      580.9673,
+      494.88098
+    ],
+    "textureOffset": [
+      265.0129,
+      3.0761204
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillAattack1",
+    "key": "player2_attack_skillAattack1",
+    "rect": [
+      0,
+      0,
+      850,
+      500
+    ],
+    "textureRect": [
+      9.07612,
+      15.07612,
+      622.8575,
+      484.9239
+    ],
+    "textureOffset": [
+      9.07612,
+      15.07612
+    ],
+    "pivot": [
+      425,
+      250
+    ],
+    "ppu": 100,
+    "displaySize": [
+      850,
+      500
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillDa1",
+    "key": "player2_attack_skillDa1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      936.0761,
+      86.07612,
+      840.8477,
+      490.84778
+    ],
+    "textureOffset": [
+      936.0761,
+      86.07612
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillDb1",
+    "key": "player2_attack_skillDb1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      1110.0267,
+      42.076122,
+      768.8971,
+      610.8478
+    ],
+    "textureOffset": [
+      1110.0267,
+      42.076122
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillDc1",
+    "key": "player2_attack_skillDc1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      1457.0762,
+      290.0761,
+      673.84766,
+      696.89716
+    ],
+    "textureOffset": [
+      1457.0762,
+      290.0761
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillDd1",
+    "key": "player2_attack_skillDd1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      1310.0762,
+      872.02673,
+      816.897,
+      457.94653
+    ],
+    "textureOffset": [
+      1310.0762,
+      872.02673
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillDe1",
+    "key": "player2_attack_skillDe1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      573.0761,
+      537.02673,
+      929.8809,
+      612.94653
+    ],
+    "textureOffset": [
+      573.0761,
+      537.02673
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "skillDf1",
+    "key": "player2_attack_skillDf1",
+    "rect": [
+      0,
+      0,
+      2144,
+      1361
+    ],
+    "textureRect": [
+      142.07613,
+      29.02675,
+      522.8904,
+      854.89716
+    ],
+    "textureOffset": [
+      142.07613,
+      29.02675
+    ],
+    "pivot": [
+      1072,
+      680.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      2144,
+      1361
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "dollThreadPrepare1",
+    "key": "player2_attack_dollThreadPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      477.02676,
+      26.07612,
+      508.89713,
+      522.91095
+    ],
+    "textureOffset": [
+      477.02676,
+      26.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "dollThreadAttack1",
+    "key": "player2_attack_dollThreadAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      453.0761,
+      11.012913,
+      546.8478,
+      544.94415
+    ],
+    "textureOffset": [
+      453.0761,
+      11.012913
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "warriorHandPrepare1",
+    "key": "player2_attack_warriorHandPrepare1",
+    "rect": [
+      0,
+      0,
+      830,
+      1155
+    ],
+    "textureRect": [
+      6.0610147,
+      6.0761204,
+      573.89606,
+      650.8478
+    ],
+    "textureOffset": [
+      6.0610147,
+      6.0761204
+    ],
+    "pivot": [
+      415,
+      577.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      830,
+      1155
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "warriorHandCharge1",
+    "key": "player2_attack_warriorHandCharge1",
+    "rect": [
+      0,
+      0,
+      830,
+      1155
+    ],
+    "textureRect": [
+      318.02676,
+      478.02676,
+      505.93698,
+      670.9303
+    ],
+    "textureOffset": [
+      318.02676,
+      478.02676
+    ],
+    "pivot": [
+      415,
+      577.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      830,
+      1155
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "greatSwordPrepare1",
+    "key": "player2_attack_greatSwordPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      443.02676,
+      7.0513167,
+      407.9219,
+      659.87256
+    ],
+    "textureOffset": [
+      443.02676,
+      7.0513167
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "greatSwordAttack1",
+    "key": "player2_attack_greatSwordAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      433.02676,
+      79.07612,
+      454.9465,
+      785.91095
+    ],
+    "textureOffset": [
+      433.02676,
+      79.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "breakPrepare1",
+    "key": "player2_attack_breakPrepare1",
+    "rect": [
+      0,
+      0,
+      1236,
+      664
+    ],
+    "textureRect": [
+      447.00403,
+      5.0761204,
+      588.96924,
+      513.89716
+    ],
+    "textureOffset": [
+      447.00403,
+      5.0761204
+    ],
+    "pivot": [
+      618,
+      332
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1236,
+      664
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "breakAttack1",
+    "key": "player2_attack_breakAttack1",
+    "rect": [
+      0,
+      0,
+      1236,
+      664
+    ],
+    "textureRect": [
+      195.07613,
+      7.0429077,
+      869.8477,
+      547.93036
+    ],
+    "textureOffset": [
+      195.07613,
+      7.0429077
+    ],
+    "pivot": [
+      618,
+      332
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1236,
+      664
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "axePrepare1",
+    "key": "player2_attack_axePrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      478.0761,
+      6.069437,
+      370.89716,
+      559.88763
+    ],
+    "textureOffset": [
+      478.0761,
+      6.069437
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "axeAttack1",
+    "key": "player2_attack_axeAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      398.02676,
+      6.026751,
+      653.94653,
+      542.89716
+    ],
+    "textureOffset": [
+      398.02676,
+      6.026751
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "hammerPrepare1",
+    "key": "player2_attack_hammerPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      335.0363,
+      11.07612,
+      539.8876,
+      637.8478
+    ],
+    "textureOffset": [
+      335.0363,
+      11.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "hammerAttack1",
+    "key": "player2_attack_hammerAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      145.06685,
+      126.07612,
+      689.90643,
+      777.91095
+    ],
+    "textureOffset": [
+      145.06685,
+      126.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "spearPrepare1",
+    "key": "player2_attack_spearPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      414.02676,
+      0.05131668,
+      422.9465,
+      708.87256
+    ],
+    "textureOffset": [
+      414.02676,
+      0.05131668
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "spearAttack1",
+    "key": "player2_attack_spearAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      437.0761,
+      0.026750982,
+      402.91095,
+      1001.89716
+    ],
+    "textureOffset": [
+      437.0761,
+      0.026750982
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "scytheOrBigPrepare1",
+    "key": "player2_attack_scytheOrBigPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      345.0761,
+      5.0761204,
+      537.9083,
+      577.88763
+    ],
+    "textureOffset": [
+      345.0761,
+      5.0761204
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "scytheOrBigAttack1",
+    "key": "player2_attack_scytheOrBigAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      373.0761,
+      4.026751,
+      821.8477,
+      768.9603
+    ],
+    "textureOffset": [
+      373.0761,
+      4.026751
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "daggerPrepare1",
+    "key": "player2_attack_daggerPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      437.0761,
+      11.07612,
+      566.8478,
+      506.84778
+    ],
+    "textureOffset": [
+      437.0761,
+      11.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "daggerAttack1",
+    "key": "player2_attack_daggerAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      483.0129,
+      3.026751,
+      369.91098,
+      770.89716
+    ],
+    "textureOffset": [
+      483.0129,
+      3.026751
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "spikeBladePrepare1",
+    "key": "player2_attack_spikeBladePrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      454.0761,
+      21.07612,
+      358.88098,
+      779.8478
+    ],
+    "textureOffset": [
+      454.0761,
+      21.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "spikeBladeAttack1",
+    "key": "player2_attack_spikeBladeAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      425.0129,
+      17.07612,
+      354.94418,
+      993.9239
+    ],
+    "textureOffset": [
+      425.0129,
+      17.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "guard1",
+    "key": "player2_attack_guard1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      453.02676,
+      53.076122,
+      654.8971,
+      521.8478
+    ],
+    "textureOffset": [
+      453.02676,
+      53.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "guardAttack1",
+    "key": "player2_attack_guardAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      453.02676,
+      53.076122,
+      654.8971,
+      521.8478
+    ],
+    "textureOffset": [
+      453.02676,
+      53.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "magiaTaktPrepare1",
+    "key": "player2_attack_magiaTaktPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      424.0761,
+      25.07612,
+      440.87256,
+      533.89716
+    ],
+    "textureOffset": [
+      424.0761,
+      25.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "magiaTaktAttack1",
+    "key": "player2_attack_magiaTaktAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      421.05133,
+      9.026751,
+      389.87256,
+      803.9603
+    ],
+    "textureOffset": [
+      421.05133,
+      9.026751
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "whipPrepare1",
+    "key": "player2_attack_whipPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      364.0761,
+      4.0129128,
+      514.8478,
+      562.9741
+    ],
+    "textureOffset": [
+      364.0761,
+      4.0129128
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "whipAttack1",
+    "key": "player2_attack_whipAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      198.01733,
+      45.042908,
+      1115.9559,
+      643.8355
+    ],
+    "textureOffset": [
+      198.01733,
+      45.042908
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "destructionMagicSwordPrepare1",
+    "key": "player2_attack_destructionMagicSwordPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      410.05133,
+      52.076122,
+      589.88403,
+      534.87256
+    ],
+    "textureOffset": [
+      410.05133,
+      52.076122
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "destructionMagicSwordAttack1",
+    "key": "player2_attack_destructionMagicSwordAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      311.0761,
+      23.02675,
+      1019.91095,
+      736.94653
+    ],
+    "textureOffset": [
+      311.0761,
+      23.02675
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "comboClubPrepare1",
+    "key": "player2_attack_comboClubPrepare1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      473.0025,
+      9.07612,
+      376.9214,
+      558.8478
+    ],
+    "textureOffset": [
+      473.0025,
+      9.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "comboClubAttack1",
+    "key": "player2_attack_comboClubAttack1",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      467.0761,
+      4.0761204,
+      539.8478,
+      642.89716
+    ],
+    "textureOffset": [
+      467.0761,
+      4.0761204
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "comboClubAttack2",
+    "key": "player2_attack_comboClubAttack2",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      362.0129,
+      10.07612,
+      549.911,
+      613.8478
+    ],
+    "textureOffset": [
+      362.0129,
+      10.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "comboClubAttack3",
+    "key": "player2_attack_comboClubAttack3",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      448.0129,
+      8.07612,
+      679.9109,
+      547.91095
+    ],
+    "textureOffset": [
+      448.0129,
+      8.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  },
+  {
+    "look": 2,
+    "state": "comboClubAttack4",
+    "key": "player2_attack_comboClubAttack4",
+    "rect": [
+      0,
+      0,
+      1343,
+      1011
+    ],
+    "textureRect": [
+      286.0761,
+      9.07612,
+      626.89716,
+      512.87616
+    ],
+    "textureOffset": [
+      286.0761,
+      9.07612
+    ],
+    "pivot": [
+      671.5,
+      505.5
+    ],
+    "ppu": 100,
+    "displaySize": [
+      1343,
+      1011
+    ],
+    "displayScale": [
+      1,
+      1
+    ],
+    "displayPivot": [
+      0.5,
+      0.5
+    ],
+    "displayPosition": [
+      0,
+      0
+    ]
+  }
+]

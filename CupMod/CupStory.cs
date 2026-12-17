@@ -22,7 +22,7 @@ public sealed partial class CupMod
     {
         // These sequences use native timing or battle inputs within a scenario script.
         if ((script, line) is ("Scenario_Warrior4", >= 570 and <= 714) or
-            ("Scenario_Hero5", >= 1916 and <= 1958) or ("Scenario_Priest5", >= 1730 and <= 1750))
+            ("Scenario_Hero5", >= 1916 and <= 1958) or ("Scenario_Priest5", >= 1732 and <= 1752))
             return false;
         return script is "Opening" or "Opening2" or "Opening3" or "Scenario" or "Ending" ||
             script.StartsWith("Scenario_", StringComparison.Ordinal) ||
@@ -85,7 +85,7 @@ public sealed partial class CupMod
         }
     }
 
-    // Native @stop positions and their @choice destinations in Steam build 26845264.
+    // Native @stop positions and their @choice destinations in Steam build 27471082.
     // Early choices deliberately prepare the existing distrust and dependence checks.
     private string? StoryDestination(Route route, string script, int line)
     {
@@ -157,7 +157,7 @@ public sealed partial class CupMod
             ("Scenario_Warrior2", 3518) => route.Box ? ".ChoiceWarriorBattleAfterKutsugaesuS" : ".ChoiceWarriorBattleAfterTsuranukuS",
             ("Scenario_Warrior2", 3549) => ".ChoiceWarriorBattleAfterKorosu",
             ("Scenario_Warrior3", 774) => ".WarriorChoiceUkenaiConfirmed",
-            ("Scenario_Warrior3", 1438) => route.Id == "dropout_warrior" ? ".ChoiceWarriorRakudaiWith" : ".ChoiceWarriorRakudaiKotowaru",
+            ("Scenario_Warrior3", 1439) => route.Id == "dropout_warrior" ? ".ChoiceWarriorRakudaiWith" : ".ChoiceWarriorRakudaiKotowaru",
             ("Scenario_Warrior5", 1102) => ".WarriorTomeru",
             ("Scenario_Warrior5", 1150) => (route.Id is "warriorGlitchBad" or "warriorAfterGlitch") &&
                 !Flag("xSwitchWarriorGlitchEnd") ? ".WarriorGlitchEnd" : ".WarriorTomeru2",
@@ -186,7 +186,7 @@ public sealed partial class CupMod
             ("Scenario_Priest4", 2914) => route.Id == "priest4NoReachBad" ? ".ChoicePriestJustLookedDown" : ".ChoicePriestDontWantToDie",
             ("Scenario_Priest5", 53) => ".ChoicePriestUnderstand",
             ("Scenario_Priest5", 143) => route.Id is "priestLowLoop" or "priestHighLoop" ? ".ChoicePriestShakeHead" : ".ChoicePriestNod",
-            ("Scenario_Priest5", 1141) => ".ChoicePriestSuki",
+            ("Scenario_Priest5", 1142) => ".ChoicePriestSuki",
             _ => null
         };
     }

@@ -1,0 +1,3398 @@
+{
+  "version": 1,
+  "coordinateSystem": "source PNG top-left pixels; sizes and rotations are native units",
+  "parts": {
+    "1": {
+      "head": [
+        575,
+        165,
+        300,
+        290
+      ],
+      "arm": [
+        525,
+        585,
+        460,
+        510
+      ],
+      "link": [
+        720,
+        410,
+        155,
+        270
+      ]
+    },
+    "2": {
+      "head": [
+        110,
+        180,
+        230,
+        330
+      ],
+      "arm": [
+        25,
+        625,
+        360,
+        460
+      ],
+      "link": [
+        180,
+        465,
+        150,
+        240
+      ]
+    }
+  },
+  "poses": [
+    {
+      "look": 1,
+      "state": "guwa",
+      "kind": "mini",
+      "width": 473,
+      "height": 484,
+      "body": "1/guwa",
+      "hair": [
+        58,
+        2,
+        399,
+        256
+      ],
+      "head": [
+        325,
+        90,
+        95,
+        95,
+        -25
+      ],
+      "arm": [
+        380,
+        265,
+        135,
+        150,
+        -25
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "attack1",
+      "kind": "body",
+      "width": 781,
+      "height": 478,
+      "body": "1/attack1",
+      "hair": [
+        240,
+        2,
+        526,
+        250
+      ],
+      "head": [
+        461.54,
+        97.23,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        472.52,
+        309.45,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "attack2",
+      "kind": "body",
+      "width": 656,
+      "height": 493,
+      "body": "1/attack2",
+      "hair": [
+        209,
+        0,
+        459,
+        271
+      ],
+      "head": [
+        402.65,
+        104.06,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        412.25,
+        268.75,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "axeAttack1",
+      "kind": "body",
+      "width": 580,
+      "height": 481,
+      "body": "1/axeAttack1",
+      "hair": [
+        72,
+        2,
+        412,
+        333
+      ],
+      "head": [
+        335.36,
+        129.1,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        316.4,
+        293.3,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "axePrepare1",
+      "kind": "body",
+      "width": 337,
+      "height": 497,
+      "body": "1/axePrepare1",
+      "hair": [
+        16,
+        92,
+        335,
+        299
+      ],
+      "head": [
+        229.52,
+        163.07,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        156.3,
+        224.09,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "breakAttack1",
+      "kind": "body",
+      "width": 870,
+      "height": 548,
+      "body": "1/breakAttack1",
+      "hair": [
+        353,
+        92,
+        806,
+        362
+      ],
+      "head": [
+        655.4,
+        148.6,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        682.0,
+        296.8,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "breakPrepare1",
+      "kind": "body",
+      "width": 589,
+      "height": 512,
+      "body": "1/breakPrepare1",
+      "hair": [
+        181,
+        103,
+        427,
+        333
+      ],
+      "head": [
+        371.55,
+        191.32,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        425.62,
+        234.59,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "comboClubAttack1",
+      "kind": "body",
+      "width": 540,
+      "height": 643,
+      "body": "1/comboClubAttack1",
+      "hair": [
+        82,
+        120,
+        358,
+        535
+      ],
+      "head": [
+        295.79,
+        279.36,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        306.39,
+        416.7,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "comboClubAttack2",
+      "kind": "body",
+      "width": 550,
+      "height": 613,
+      "body": "1/comboClubAttack2",
+      "hair": [
+        204,
+        101,
+        500,
+        566
+      ],
+      "head": [
+        433.28,
+        279.56,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        369.98,
+        377.74,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "comboClubAttack3",
+      "kind": "body",
+      "width": 680,
+      "height": 548,
+      "body": "1/comboClubAttack3",
+      "hair": [
+        54,
+        12,
+        366,
+        417
+      ],
+      "head": [
+        295.68,
+        167.52,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        307.66,
+        347.4,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "comboClubAttack4",
+      "kind": "body",
+      "width": 627,
+      "height": 513,
+      "body": "1/comboClubAttack4",
+      "hair": [
+        260,
+        2,
+        618,
+        398
+      ],
+      "head": [
+        537.31,
+        154.06,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        398.34,
+        284.78,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "comboClubPrepare1",
+      "kind": "body",
+      "width": 368,
+      "height": 558,
+      "body": "1/comboClubPrepare1",
+      "hair": [
+        55,
+        104,
+        340,
+        482
+      ],
+      "head": [
+        275.76,
+        249.15,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        238.36,
+        333.36,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "daggerAttack1",
+      "kind": "body",
+      "width": 318,
+      "height": 662,
+      "body": "1/daggerAttack1",
+      "hair": [
+        3,
+        213,
+        298,
+        527
+      ],
+      "head": [
+        231.51,
+        333.58,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        242.83,
+        530.12,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "daggerPrepare1",
+      "kind": "body",
+      "width": 527,
+      "height": 471,
+      "body": "1/daggerPrepare1",
+      "hair": [
+        77,
+        2,
+        339,
+        302
+      ],
+      "head": [
+        279.95,
+        117.2,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        290.01,
+        283.65,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "destructionMagicSwordAttack1",
+      "kind": "body",
+      "width": 899,
+      "height": 649,
+      "body": "1/destructionMagicSwordAttack1",
+      "hair": [
+        206,
+        177,
+        451,
+        540
+      ],
+      "head": [
+        395.78,
+        316.39,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        405.18,
+        440.38,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "destructionMagicSwordPrepare1",
+      "kind": "body",
+      "width": 534,
+      "height": 485,
+      "body": "1/destructionMagicSwordPrepare1",
+      "hair": [
+        100,
+        2,
+        477,
+        257
+      ],
+      "head": [
+        333.31,
+        181.1,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        279.28,
+        389.86,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "dollThreadAttack1",
+      "kind": "body",
+      "width": 494,
+      "height": 494,
+      "body": "1/dollThreadAttack1",
+      "hair": [
+        53,
+        2,
+        327,
+        367
+      ],
+      "head": [
+        265.24,
+        142.16,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        275.76,
+        296.55,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "dollThreadPrepare1",
+      "kind": "body",
+      "width": 438,
+      "height": 448,
+      "body": "1/dollThreadPrepare1",
+      "hair": [
+        57,
+        2,
+        393,
+        327
+      ],
+      "head": [
+        285.55,
+        141.93,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        285.55,
+        261.71,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "greatSwordAttack1",
+      "kind": "body",
+      "width": 396,
+      "height": 686,
+      "body": "1/greatSwordAttack1",
+      "hair": [
+        51,
+        196,
+        373,
+        574
+      ],
+      "head": [
+        300.42,
+        341.15,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        312.79,
+        542.15,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "greatSwordPrepare1",
+      "kind": "body",
+      "width": 360,
+      "height": 582,
+      "body": "1/greatSwordPrepare1",
+      "hair": [
+        41,
+        103,
+        131,
+        238
+      ],
+      "head": [
+        129.11,
+        121.36,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        83.87,
+        293.83,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "guard1",
+      "kind": "body",
+      "width": 655,
+      "height": 522,
+      "body": "1/guard1",
+      "hair": [
+        21,
+        2,
+        355,
+        407
+      ],
+      "head": [
+        279.72,
+        157.52,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        292.54,
+        361.05,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "guardAttack1",
+      "kind": "body",
+      "width": 655,
+      "height": 522,
+      "body": "1/guardAttack1",
+      "hair": [
+        21,
+        2,
+        355,
+        407
+      ],
+      "head": [
+        279.72,
+        157.52,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        292.54,
+        361.05,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "hammerAttack1",
+      "kind": "body",
+      "width": 633,
+      "height": 720,
+      "body": "1/hammerAttack1",
+      "hair": [
+        288,
+        244,
+        582,
+        583
+      ],
+      "head": [
+        515.73,
+        374.18,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        527.02,
+        560.05,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "hammerPrepare1",
+      "kind": "body",
+      "width": 503,
+      "height": 594,
+      "body": "1/hammerPrepare1",
+      "hair": [
+        115,
+        2,
+        395,
+        337
+      ],
+      "head": [
+        331.89,
+        130.64,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        342.64,
+        303.0,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "heal1",
+      "kind": "body",
+      "width": 279,
+      "height": 500,
+      "body": "1/heal1",
+      "hair": [
+        2,
+        0,
+        249,
+        274
+      ],
+      "head": [
+        185,
+        86,
+        85,
+        85,
+        -15
+      ],
+      "arm": [
+        235,
+        125,
+        110,
+        120,
+        -25
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "magiaTaktAttack1",
+      "kind": "body",
+      "width": 326,
+      "height": 672,
+      "body": "1/magiaTaktAttack1",
+      "hair": [
+        70,
+        201,
+        289,
+        520
+      ],
+      "head": [
+        239.64,
+        323.5,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        248.05,
+        436.42,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "magiaTaktPrepare1",
+      "kind": "body",
+      "width": 397,
+      "height": 486,
+      "body": "1/magiaTaktPrepare1",
+      "hair": [
+        85,
+        2,
+        345,
+        359
+      ],
+      "head": [
+        286.4,
+        139.09,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        296.38,
+        281.5,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "magicCharge1",
+      "kind": "body",
+      "width": 517,
+      "height": 478,
+      "body": "1/magicCharge1",
+      "hair": [
+        88,
+        2,
+        351,
+        279
+      ],
+      "head": [
+        291.72,
+        108.37,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        301.82,
+        284.72,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "magicUse1",
+      "kind": "body",
+      "width": 498,
+      "height": 494,
+      "body": "1/magicUse1",
+      "hair": [
+        45,
+        0,
+        286,
+        315
+      ],
+      "head": [
+        231.68,
+        120.96,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        240.93,
+        259.07,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "prepare1",
+      "kind": "body",
+      "width": 388,
+      "height": 482,
+      "body": "1/prepare1",
+      "hair": [
+        68,
+        2,
+        313,
+        255
+      ],
+      "head": [
+        257.78,
+        99.15,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        267.18,
+        265.38,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "prepare2",
+      "kind": "body",
+      "width": 769,
+      "height": 489,
+      "body": "1/prepare2",
+      "hair": [
+        69,
+        3,
+        327,
+        286
+      ],
+      "head": [
+        268.85,
+        111.67,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        278.75,
+        280.35,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "scytheOrBigAttack1",
+      "kind": "body",
+      "width": 746,
+      "height": 699,
+      "body": "1/scytheOrBigAttack1",
+      "hair": [
+        104,
+        102,
+        408,
+        407
+      ],
+      "head": [
+        339.48,
+        219.12,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        351.15,
+        428.8,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "scytheOrBigPrepare1",
+      "kind": "body",
+      "width": 514,
+      "height": 552,
+      "body": "1/scytheOrBigPrepare1",
+      "hair": [
+        180,
+        2,
+        437,
+        300
+      ],
+      "head": [
+        379.07,
+        116.43,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        388.94,
+        278.27,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "shot1",
+      "kind": "body",
+      "width": 405,
+      "height": 646,
+      "body": "1/shot1",
+      "hair": [
+        2,
+        91,
+        332,
+        472
+      ],
+      "head": [
+        257.62,
+        237.3,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        270.29,
+        445.75,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillAattack1",
+      "kind": "body",
+      "width": 623,
+      "height": 495,
+      "body": "1/skillAattack1",
+      "hair": [
+        163,
+        0,
+        521,
+        248
+      ],
+      "head": [
+        381.8,
+        171.58,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        435.23,
+        241.88,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillAprepare1",
+      "kind": "body",
+      "width": 581,
+      "height": 495,
+      "body": "1/skillAprepare1",
+      "hair": [
+        99,
+        2,
+        366,
+        317
+      ],
+      "head": [
+        305.82,
+        122.96,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        316.07,
+        289.02,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillDa1",
+      "kind": "body",
+      "width": 841,
+      "height": 491,
+      "body": "1/skillDa1",
+      "hair": [
+        90,
+        2,
+        327,
+        368
+      ],
+      "head": [
+        273.58,
+        142.54,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        282.68,
+        256.77,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillDb1",
+      "kind": "body",
+      "width": 766,
+      "height": 611,
+      "body": "1/skillDb1",
+      "hair": [
+        79,
+        2,
+        348,
+        362
+      ],
+      "head": [
+        287.37,
+        140.24,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        297.7,
+        291.18,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillDc1",
+      "kind": "body",
+      "width": 674,
+      "height": 697,
+      "body": "1/skillDc1",
+      "hair": [
+        82,
+        2,
+        392,
+        380
+      ],
+      "head": [
+        322.13,
+        147.15,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        334.03,
+        335.25,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillDd1",
+      "kind": "body",
+      "width": 817,
+      "height": 458,
+      "body": "1/skillDd1",
+      "hair": [
+        260,
+        2,
+        622,
+        271
+      ],
+      "head": [
+        523.32,
+        139.3,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        587.9,
+        272.06,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillDe1",
+      "kind": "body",
+      "width": 930,
+      "height": 613,
+      "body": "1/skillDe1",
+      "hair": [
+        277,
+        97,
+        766,
+        490
+      ],
+      "head": [
+        618.52,
+        274.18,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        687.2,
+        185.3,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "skillDf1",
+      "kind": "body",
+      "width": 530,
+      "height": 855,
+      "body": "1/skillDf1",
+      "hair": [
+        2,
+        412,
+        280,
+        776
+      ],
+      "head": [
+        326.02,
+        565.82,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        468.41,
+        598.36,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_0",
+      "kind": "body",
+      "width": 492,
+      "height": 487,
+      "body": "1/sosei1_x8_0",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_1",
+      "kind": "body",
+      "width": 452,
+      "height": 439,
+      "body": "1/sosei1_x8_1",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_2",
+      "kind": "body",
+      "width": 410,
+      "height": 407,
+      "body": "1/sosei1_x8_2",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_3",
+      "kind": "body",
+      "width": 367,
+      "height": 407,
+      "body": "1/sosei1_x8_3",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_4",
+      "kind": "body",
+      "width": 377,
+      "height": 446,
+      "body": "1/sosei1_x8_4",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_5",
+      "kind": "body",
+      "width": 417,
+      "height": 446,
+      "body": "1/sosei1_x8_5",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_6",
+      "kind": "body",
+      "width": 417,
+      "height": 446,
+      "body": "1/sosei1_x8_6",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "sosei1_x8_7",
+      "kind": "body",
+      "width": 489,
+      "height": 470,
+      "body": "1/sosei1_x8_7",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 1,
+      "state": "spearAttack1",
+      "kind": "body",
+      "width": 422,
+      "height": 922,
+      "body": "1/spearAttack1",
+      "hair": [
+        91,
+        377,
+        420,
+        698
+      ],
+      "head": [
+        345.84,
+        500.26,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        358.48,
+        730.67,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "spearPrepare1",
+      "kind": "body",
+      "width": 384,
+      "height": 641,
+      "body": "1/spearPrepare1",
+      "hair": [
+        59,
+        117,
+        341,
+        399
+      ],
+      "head": [
+        277.44,
+        225.29,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        288.27,
+        420.15,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "spikeBladeAttack1",
+      "kind": "body",
+      "width": 321,
+      "height": 865,
+      "body": "1/spikeBladeAttack1",
+      "hair": [
+        2,
+        326,
+        303,
+        625
+      ],
+      "head": [
+        235.15,
+        440.82,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        246.71,
+        649.58,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "spikeBladePrepare1",
+      "kind": "body",
+      "width": 325,
+      "height": 706,
+      "body": "1/spikeBladePrepare1",
+      "hair": [
+        17,
+        195,
+        261,
+        495
+      ],
+      "head": [
+        206.0,
+        310.2,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        215.37,
+        457.3,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "throw1",
+      "kind": "body",
+      "width": 880,
+      "height": 901,
+      "body": "1/throw1",
+      "hair": [
+        6,
+        356,
+        461,
+        706
+      ],
+      "head": [
+        311.68,
+        493.27,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        363.01,
+        625.87,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "wait1",
+      "kind": "body",
+      "width": 257,
+      "height": 493,
+      "body": "1/wait1",
+      "hair": [
+        4,
+        2,
+        253,
+        256
+      ],
+      "head": [
+        196.88,
+        99.54,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        206.44,
+        269.68,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "warriorHandCharge1",
+      "kind": "body",
+      "width": 506,
+      "height": 667,
+      "body": "1/warriorHandCharge1",
+      "hair": [
+        253,
+        125,
+        504,
+        508
+      ],
+      "head": [
+        447.42,
+        272.07,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        457.06,
+        394.82,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "warriorHandPrepare1",
+      "kind": "body",
+      "width": 574,
+      "height": 651,
+      "body": "1/warriorHandPrepare1",
+      "hair": [
+        234,
+        2,
+        515,
+        428
+      ],
+      "head": [
+        451.66,
+        165.58,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        462.45,
+        304.07,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "whipAttack1",
+      "kind": "body",
+      "width": 1116,
+      "height": 648,
+      "body": "1/whipAttack1",
+      "hair": [
+        315,
+        152,
+        630,
+        474
+      ],
+      "head": [
+        559.0,
+        275.65,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        571.1,
+        490.62,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "whipPrepare1",
+      "kind": "body",
+      "width": 485,
+      "height": 530,
+      "body": "1/whipPrepare1",
+      "hair": [
+        132,
+        2,
+        422,
+        295
+      ],
+      "head": [
+        356.63,
+        114.51,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        367.77,
+        313.75,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "stepBack",
+      "kind": "mini",
+      "width": 355,
+      "height": 461,
+      "body": "1/stepBack",
+      "hair": [
+        2,
+        2,
+        292,
+        309
+      ],
+      "head": [
+        226.63,
+        119.89,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        237.77,
+        313.75,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "stepFront",
+      "kind": "mini",
+      "width": 498,
+      "height": 426,
+      "body": "1/stepFront",
+      "hair": [
+        2,
+        2,
+        433,
+        256
+      ],
+      "head": [
+        283.68,
+        155.2,
+        96.29,
+        93.13,
+        0
+      ],
+      "arm": [
+        283.68,
+        247.68,
+        147.66,
+        163.59,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 1,
+      "state": "taore",
+      "kind": "mini",
+      "width": 626,
+      "height": 511,
+      "body": "1/taore",
+      "hair": [
+        343,
+        310,
+        624,
+        499
+      ],
+      "head": [
+        470,
+        420,
+        85,
+        82,
+        90
+      ],
+      "arm": [
+        315,
+        415,
+        135,
+        145,
+        90
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "guwa",
+      "kind": "mini",
+      "width": 473,
+      "height": 478,
+      "body": "2/guwa",
+      "hair": [
+        154,
+        2,
+        407,
+        160
+      ],
+      "head": [
+        175,
+        90,
+        85,
+        115,
+        20
+      ],
+      "arm": [
+        140,
+        300,
+        125,
+        150,
+        -45
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "attack1",
+      "kind": "body",
+      "width": 663,
+      "height": 469,
+      "body": "2/attack1",
+      "hair": [
+        285,
+        5,
+        482,
+        179
+      ],
+      "head": [
+        288.05,
+        104.88,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        281.75,
+        272.92,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "attack2",
+      "kind": "body",
+      "width": 540,
+      "height": 440,
+      "body": "2/attack2",
+      "hair": [
+        228,
+        2,
+        453,
+        187
+      ],
+      "head": [
+        231.49,
+        108.19,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        224.29,
+        308.0,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "axeAttack1",
+      "kind": "body",
+      "width": 654,
+      "height": 543,
+      "body": "2/axeAttack1",
+      "hair": [
+        142,
+        2,
+        383,
+        204
+      ],
+      "head": [
+        145.74,
+        117.95,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        138.02,
+        329.76,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "axePrepare1",
+      "kind": "body",
+      "width": 371,
+      "height": 560,
+      "body": "2/axePrepare1",
+      "hair": [
+        22,
+        104,
+        147,
+        280
+      ],
+      "head": [
+        81.86,
+        192.73,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        125.5,
+        318.18,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "breakAttack1",
+      "kind": "body",
+      "width": 870,
+      "height": 548,
+      "body": "2/breakAttack1",
+      "hair": [
+        340,
+        92,
+        590,
+        321
+      ],
+      "head": [
+        343.88,
+        223.45,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        335.88,
+        432.0,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "breakPrepare1",
+      "kind": "body",
+      "width": 589,
+      "height": 514,
+      "body": "2/breakPrepare1",
+      "hair": [
+        227,
+        103,
+        433,
+        191
+      ],
+      "head": [
+        230.19,
+        153.51,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        267.74,
+        289.11,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "comboClubAttack1",
+      "kind": "body",
+      "width": 540,
+      "height": 643,
+      "body": "2/comboClubAttack1",
+      "hair": [
+        100,
+        120,
+        343,
+        334
+      ],
+      "head": [
+        103.77,
+        242.84,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        95.99,
+        450.48,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "comboClubAttack2",
+      "kind": "body",
+      "width": 550,
+      "height": 614,
+      "body": "2/comboClubAttack2",
+      "hair": [
+        204,
+        101,
+        425,
+        268
+      ],
+      "head": [
+        207.43,
+        196.86,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        200.68,
+        336.73,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "comboClubAttack3",
+      "kind": "body",
+      "width": 680,
+      "height": 548,
+      "body": "2/comboClubAttack3",
+      "hair": [
+        120,
+        12,
+        336,
+        249
+      ],
+      "head": [
+        123.35,
+        148.04,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        116.44,
+        305.76,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "comboClubAttack4",
+      "kind": "body",
+      "width": 627,
+      "height": 513,
+      "body": "2/comboClubAttack4",
+      "hair": [
+        260,
+        2,
+        501,
+        185
+      ],
+      "head": [
+        263.74,
+        107.04,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        256.02,
+        329.76,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "comboClubPrepare1",
+      "kind": "body",
+      "width": 377,
+      "height": 559,
+      "body": "2/comboClubPrepare1",
+      "hair": [
+        129,
+        120,
+        271,
+        252
+      ],
+      "head": [
+        215.73,
+        203.26,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        253.85,
+        317.62,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "daggerAttack1",
+      "kind": "body",
+      "width": 370,
+      "height": 771,
+      "body": "2/daggerAttack1",
+      "hair": [
+        11,
+        248,
+        233,
+        466
+      ],
+      "head": [
+        14.44,
+        373.13,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        111.27,
+        473.97,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "daggerPrepare1",
+      "kind": "body",
+      "width": 567,
+      "height": 507,
+      "body": "2/daggerPrepare1",
+      "hair": [
+        125,
+        2,
+        331,
+        182
+      ],
+      "head": [
+        128.19,
+        105.32,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        121.6,
+        282.16,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "destructionMagicSwordAttack1",
+      "kind": "body",
+      "width": 1020,
+      "height": 737,
+      "body": "2/destructionMagicSwordAttack1",
+      "hair": [
+        286,
+        201,
+        506,
+        404
+      ],
+      "head": [
+        289.41,
+        317.52,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        282.37,
+        500.2,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "destructionMagicSwordPrepare1",
+      "kind": "body",
+      "width": 590,
+      "height": 535,
+      "body": "2/destructionMagicSwordPrepare1",
+      "hair": [
+        119,
+        2,
+        352,
+        214
+      ],
+      "head": [
+        122.61,
+        123.69,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        295.0,
+        388.1,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "dollThreadAttack1",
+      "kind": "body",
+      "width": 547,
+      "height": 545,
+      "body": "2/dollThreadAttack1",
+      "hair": [
+        107,
+        2,
+        340,
+        206
+      ],
+      "head": [
+        110.61,
+        119.1,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        103.16,
+        318.88,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "dollThreadPrepare1",
+      "kind": "body",
+      "width": 509,
+      "height": 523,
+      "body": "2/dollThreadPrepare1",
+      "hair": [
+        78,
+        2,
+        294,
+        203
+      ],
+      "head": [
+        81.35,
+        117.37,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        152.14,
+        256.38,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "greatSwordAttack1",
+      "kind": "body",
+      "width": 455,
+      "height": 786,
+      "body": "2/greatSwordAttack1",
+      "hair": [
+        98,
+        224,
+        325,
+        421
+      ],
+      "head": [
+        101.52,
+        337.08,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        152.41,
+        475.6,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "greatSwordPrepare1",
+      "kind": "body",
+      "width": 408,
+      "height": 660,
+      "body": "2/greatSwordPrepare1",
+      "hair": [
+        236,
+        124,
+        303,
+        186
+      ],
+      "head": [
+        143.55,
+        155.0,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        108.55,
+        361.82,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "guard1",
+      "kind": "body",
+      "width": 655,
+      "height": 522,
+      "body": "2/guard1",
+      "hair": [
+        72,
+        2,
+        285,
+        180
+      ],
+      "head": [
+        75.3,
+        104.17,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        68.49,
+        291.68,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "guardAttack1",
+      "kind": "body",
+      "width": 655,
+      "height": 522,
+      "body": "2/guardAttack1",
+      "hair": [
+        72,
+        2,
+        285,
+        180
+      ],
+      "head": [
+        75.3,
+        104.17,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        68.49,
+        291.68,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "hammerAttack1",
+      "kind": "body",
+      "width": 690,
+      "height": 778,
+      "body": "2/hammerAttack1",
+      "hair": [
+        341,
+        264,
+        568,
+        417
+      ],
+      "head": [
+        344.52,
+        351.82,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        337.25,
+        572.72,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "hammerPrepare1",
+      "kind": "body",
+      "width": 540,
+      "height": 638,
+      "body": "2/hammerPrepare1",
+      "hair": [
+        199,
+        2,
+        422,
+        197
+      ],
+      "head": [
+        202.46,
+        113.93,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        195.32,
+        305.28,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "heal1",
+      "kind": "body",
+      "width": 323,
+      "height": 500,
+      "body": "2/heal1",
+      "hair": [
+        29,
+        7,
+        272,
+        182
+      ],
+      "head": [
+        32.77,
+        107.45,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        75.59,
+        269.64,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "magiaTaktAttack1",
+      "kind": "body",
+      "width": 390,
+      "height": 804,
+      "body": "2/magiaTaktAttack1",
+      "hair": [
+        89,
+        244,
+        304,
+        459
+      ],
+      "head": [
+        92.33,
+        367.41,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        85.45,
+        536.4,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "magiaTaktPrepare1",
+      "kind": "body",
+      "width": 441,
+      "height": 534,
+      "body": "2/magiaTaktPrepare1",
+      "hair": [
+        111,
+        2,
+        326,
+        215
+      ],
+      "head": [
+        114.33,
+        124.26,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        107.45,
+        294.4,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "magicCharge1",
+      "kind": "body",
+      "width": 536,
+      "height": 496,
+      "body": "2/magicCharge1",
+      "hair": [
+        143,
+        2,
+        364,
+        155
+      ],
+      "head": [
+        146.43,
+        89.82,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        181.76,
+        267.71,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "magicUse1",
+      "kind": "body",
+      "width": 549,
+      "height": 500,
+      "body": "2/magicUse1",
+      "hair": [
+        96,
+        0,
+        331,
+        136
+      ],
+      "head": [
+        99.64,
+        78.06,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        173.86,
+        237.42,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "prepare1",
+      "kind": "body",
+      "width": 384,
+      "height": 461,
+      "body": "2/prepare1",
+      "hair": [
+        152,
+        3,
+        377,
+        176
+      ],
+      "head": [
+        155.49,
+        102.3,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        173.78,
+        266.94,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "prepare2",
+      "kind": "body",
+      "width": 465,
+      "height": 461,
+      "body": "2/prepare2",
+      "hair": [
+        77,
+        2,
+        297,
+        179
+      ],
+      "head": [
+        80.41,
+        103.6,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        141.41,
+        264.66,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "scytheOrBigAttack1",
+      "kind": "body",
+      "width": 822,
+      "height": 769,
+      "body": "2/scytheOrBigAttack1",
+      "hair": [
+        186,
+        112,
+        403,
+        293
+      ],
+      "head": [
+        189.36,
+        215.89,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        182.42,
+        407.12,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "scytheOrBigPrepare1",
+      "kind": "body",
+      "width": 538,
+      "height": 578,
+      "body": "2/scytheOrBigPrepare1",
+      "hair": [
+        189,
+        2,
+        398,
+        166
+      ],
+      "head": [
+        192.24,
+        96.14,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        204.39,
+        274.95,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "shot1",
+      "kind": "body",
+      "width": 395,
+      "height": 646,
+      "body": "2/shot1",
+      "hair": [
+        13,
+        91,
+        233,
+        316
+      ],
+      "head": [
+        16.41,
+        220.15,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        110.19,
+        385.36,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillAattack1",
+      "kind": "body",
+      "width": 623,
+      "height": 485,
+      "body": "2/skillAattack1",
+      "hair": [
+        163,
+        0,
+        362,
+        180
+      ],
+      "head": [
+        166.08,
+        103.32,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        227.14,
+        262.18,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillAprepare1",
+      "kind": "body",
+      "width": 581,
+      "height": 495,
+      "body": "2/skillAprepare1",
+      "hair": [
+        132,
+        2,
+        366,
+        205
+      ],
+      "head": [
+        135.63,
+        118.52,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        128.14,
+        320.24,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillDa1",
+      "kind": "body",
+      "width": 841,
+      "height": 491,
+      "body": "2/skillDa1",
+      "hair": [
+        109,
+        2,
+        349,
+        197
+      ],
+      "head": [
+        112.72,
+        113.93,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        105.04,
+        328.4,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillDb1",
+      "kind": "body",
+      "width": 769,
+      "height": 611,
+      "body": "2/skillDb1",
+      "hair": [
+        132,
+        2,
+        365,
+        228
+      ],
+      "head": [
+        135.61,
+        131.72,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        128.16,
+        318.88,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillDc1",
+      "kind": "body",
+      "width": 674,
+      "height": 697,
+      "body": "2/skillDc1",
+      "hair": [
+        154,
+        2,
+        392,
+        206
+      ],
+      "head": [
+        157.69,
+        119.1,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        150.07,
+        325.68,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillDd1",
+      "kind": "body",
+      "width": 817,
+      "height": 458,
+      "body": "2/skillDd1",
+      "hair": [
+        260,
+        2,
+        522,
+        213
+      ],
+      "head": [
+        264.06,
+        123.11,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        372.62,
+        300.76,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "skillDe1",
+      "kind": "body",
+      "width": 930,
+      "height": 613,
+      "body": "2/skillDe1",
+      "hair": [
+        277,
+        156,
+        555,
+        422
+      ],
+      "head": [
+        281.31,
+        308.68,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        513.48,
+        266.1,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": false
+    },
+    {
+      "look": 2,
+      "state": "skillDf1",
+      "kind": "body",
+      "width": 523,
+      "height": 855,
+      "body": "2/skillDf1",
+      "hair": [
+        38,
+        412,
+        257,
+        668
+      ],
+      "head": [
+        41.39,
+        558.94,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        302.18,
+        590.23,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": false
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_0",
+      "kind": "body",
+      "width": 492,
+      "height": 487,
+      "body": "2/sosei1_x8_0",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_1",
+      "kind": "body",
+      "width": 452,
+      "height": 439,
+      "body": "2/sosei1_x8_1",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_2",
+      "kind": "body",
+      "width": 410,
+      "height": 407,
+      "body": "2/sosei1_x8_2",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_3",
+      "kind": "body",
+      "width": 367,
+      "height": 407,
+      "body": "2/sosei1_x8_3",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_4",
+      "kind": "body",
+      "width": 377,
+      "height": 446,
+      "body": "2/sosei1_x8_4",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_5",
+      "kind": "body",
+      "width": 417,
+      "height": 446,
+      "body": "2/sosei1_x8_5",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_6",
+      "kind": "body",
+      "width": 417,
+      "height": 446,
+      "body": "2/sosei1_x8_6",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "sosei1_x8_7",
+      "kind": "body",
+      "width": 489,
+      "height": 460,
+      "body": "2/sosei1_x8_7",
+      "passthrough": true,
+      "reason": "Native resurrection transformation sequence, not a normal soldier pose; retain original frame without a floating slime layer."
+    },
+    {
+      "look": 2,
+      "state": "spearAttack1",
+      "kind": "body",
+      "width": 403,
+      "height": 1002,
+      "body": "2/spearAttack1",
+      "hair": [
+        157,
+        410,
+        368,
+        578
+      ],
+      "head": [
+        160.27,
+        506.43,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        153.52,
+        696.96,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "spearPrepare1",
+      "kind": "body",
+      "width": 423,
+      "height": 709,
+      "body": "2/spearPrepare1",
+      "hair": [
+        166,
+        129,
+        376,
+        317
+      ],
+      "head": [
+        169.25,
+        236.91,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        162.53,
+        414.6,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "spikeBladeAttack1",
+      "kind": "body",
+      "width": 355,
+      "height": 994,
+      "body": "2/spikeBladeAttack1",
+      "hair": [
+        33,
+        373,
+        200,
+        604
+      ],
+      "head": [
+        35.59,
+        505.59,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        139.9,
+        661.5,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "spikeBladePrepare1",
+      "kind": "body",
+      "width": 359,
+      "height": 780,
+      "body": "2/spikeBladePrepare1",
+      "hair": [
+        63,
+        216,
+        261,
+        416
+      ],
+      "head": [
+        66.07,
+        330.8,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        59.73,
+        485.28,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "throw1",
+      "kind": "body",
+      "width": 409,
+      "height": 548,
+      "body": "2/throw1",
+      "hair": [
+        46,
+        3,
+        253,
+        228
+      ],
+      "head": [
+        49.21,
+        132.15,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        42.58,
+        284.52,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "wait1",
+      "kind": "body",
+      "width": 264,
+      "height": 497,
+      "body": "2/wait1",
+      "hair": [
+        36,
+        2,
+        238,
+        193
+      ],
+      "head": [
+        39.13,
+        111.63,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        32.67,
+        276.72,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "warriorHandCharge1",
+      "kind": "body",
+      "width": 506,
+      "height": 671,
+      "body": "2/warriorHandCharge1",
+      "hair": [
+        274,
+        125,
+        504,
+        322
+      ],
+      "head": [
+        277.56,
+        238.08,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        270.2,
+        437.8,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "warriorHandPrepare1",
+      "kind": "body",
+      "width": 574,
+      "height": 651,
+      "body": "2/warriorHandPrepare1",
+      "hair": [
+        234,
+        2,
+        491,
+        217
+      ],
+      "head": [
+        237.98,
+        125.41,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        229.76,
+        351.52,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "whipAttack1",
+      "kind": "body",
+      "width": 1116,
+      "height": 644,
+      "body": "2/whipAttack1",
+      "hair": [
+        337,
+        116,
+        564,
+        303
+      ],
+      "head": [
+        340.52,
+        223.34,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        333.25,
+        424.72,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "whipPrepare1",
+      "kind": "body",
+      "width": 515,
+      "height": 563,
+      "body": "2/whipPrepare1",
+      "hair": [
+        166,
+        2,
+        377,
+        185
+      ],
+      "head": [
+        169.27,
+        107.04,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        162.52,
+        288.96,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "stepBack",
+      "kind": "mini",
+      "width": 386,
+      "height": 499,
+      "body": "2/stepBack",
+      "hair": [
+        87,
+        2,
+        339,
+        190
+      ],
+      "head": [
+        90.91,
+        109.91,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        82.84,
+        344.72,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "stepFront",
+      "kind": "mini",
+      "width": 502,
+      "height": 482,
+      "body": "2/stepFront",
+      "hair": [
+        2,
+        2,
+        209,
+        195
+      ],
+      "head": [
+        5.21,
+        112.78,
+        74.4,
+        106.8,
+        0
+      ],
+      "arm": [
+        137.11,
+        255.24,
+        116.55,
+        148.87,
+        0
+      ],
+      "link": true
+    },
+    {
+      "look": 2,
+      "state": "taore",
+      "kind": "mini",
+      "width": 454,
+      "height": 188,
+      "body": "2/taore",
+      "hair": [
+        324,
+        3,
+        452,
+        176
+      ],
+      "head": [
+        410,
+        62,
+        70,
+        90,
+        90
+      ],
+      "arm": [
+        275,
+        100,
+        115,
+        145,
+        90
+      ],
+      "link": true
+    }
+  ]
+}

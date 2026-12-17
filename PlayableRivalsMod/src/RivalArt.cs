@@ -111,9 +111,10 @@ public sealed partial class RivalMod
                 if (script == null) continue;
                 Rival role = script.EndsWith(".PartnerChoiceHero", StringComparison.Ordinal) ? Rival.Outcast :
                     script.EndsWith(".PartnerChoiceWarrior", StringComparison.Ordinal) ? Rival.Villainess :
-                    script.EndsWith(".PartnerChoiceMage", StringComparison.Ordinal) ? Rival.Dropout : Rival.None;
+                    script.EndsWith(".PartnerChoiceMage", StringComparison.Ordinal) ? Rival.Dropout :
+                    script.EndsWith(".PartnerChoicePriest", StringComparison.Ordinal) ? Rival.Held : Rival.None;
                 if (role == Rival.None) continue;
-                var pic = FindArt("select/" + RivalRules.Id(role));
+                var pic = role == Rival.Held ? HeldUi.Portrait(GetHeldBodyLookType(), true) : FindArt("select/" + RivalRules.Id(role));
                 if (pic != null)
                 {
                     foreach (var image in button.GetComponentsInChildren<Image>(true))
@@ -150,6 +151,7 @@ public sealed partial class RivalMod
             Rival.Outcast => name is "勇者" or "Hero",
             Rival.Villainess => name is "战士" or "戰士" or "戦士" or "Warrior",
             Rival.Dropout => name is "魔法师" or "魔法師" or "魔法使い" or "Mage",
+            Rival.Held => name is "僧侣" or "僧侶" or "Priest",
             _ => false
         };
     }
@@ -177,7 +179,7 @@ public sealed partial class RivalMod
     {
         // Status widgets keep their owner when the formation re-parents their transforms.
         var role = Role;
-        Sprite? replacement = role == Rival.None ? null :
+        Sprite? replacement = role == Rival.Held ? HeldUi.Dot(GetHeldBodyLookType(), HeldPredation, Flag("partnerDeath")) : role == Rival.None ? null :
             FindArt("dot/dot_" + RivalRules.Id(role) + (Flag("partnerDeath") ? "_dead" : ""));
         foreach (var status in UnityEngine.Object.FindObjectsByType<DraggableStatusUI>(FindObjectsSortMode.None))
         {
@@ -185,7 +187,7 @@ public sealed partial class RivalMod
             {
                 if (role != Rival.None && name.text != RivalRules.Name(role))
                     name.text = RivalRules.Name(role);
-                else if (role == Rival.None && (name.text is "放逐者" or "反派千金" or "落选者"))
+                else if (role == Rival.None && (name.text is "放逐者" or "反派千金" or "落选者" or "赫德"))
                     status.ChangeNameAndIcon();
             }
             var image = status.characterImage;
@@ -195,7 +197,7 @@ public sealed partial class RivalMod
             {
                 if (displayed != replacement) image.overrideSprite = replacement;
             }
-            else if (displayed != null && displayed.name.StartsWith("rivals/dot/", StringComparison.Ordinal))
+            else if (displayed != null && (displayed.name.StartsWith("rivals/dot/", StringComparison.Ordinal) || displayed.name.StartsWith("held/ui/dot/", StringComparison.Ordinal)))
                 image.overrideSprite = null;
         }
         foreach (var controller in UnityEngine.Object.FindObjectsByType<StatusFaceController>(
@@ -211,6 +213,12 @@ public sealed partial class RivalMod
         if (parent == null) return;
         var backdrop = parent.Find("RivalsProfileBackdrop")?.GetComponent<Image>();
         var original = image.sprite;
+        if (role == Rival.Held)
+        {
+            image.overrideSprite = HeldUi.Portrait(GetHeldBodyLookType());
+            return;
+        }
+        if (displayed != null && displayed.name.StartsWith("held/", StringComparison.Ordinal)) image.overrideSprite = null;
         if (role == Rival.None || original == null)
         {
             if (backdrop != null) backdrop.enabled = false;
@@ -297,7 +305,7 @@ public sealed partial class RivalMod
         var stats = RivalRules.GetStats(role, 1);
         var first = RivalRules.Skills(role)[0];
         var weapon = RivalRules.FormFor(role, 1, 0, false);
-        mod.GetCard(weapon).battleActionSetData.actionValues[0] =
+        if (role != Rival.Held) mod.GetCard(weapon).battleActionSetData.actionValues[0] =
             weapon == Card.Sword ? 18 : RivalRules.Amount(weapon, 1, stats);
         if (role == Rival.Villainess)
         {
@@ -305,7 +313,8 @@ public sealed partial class RivalMod
             values[0] = RivalRules.ElementStacks("fire", stats.Mag);
             values[2] = RivalRules.Amount(Card.Love, 1, stats);
         }
-        __0 = $"store|{args[1]}|{(int)first},{(int)weapon}|{stats.Str}|{stats.Dex}|{stats.Agi}|{stats.Mag}|1";
+        string preview = role == Rival.Held ? string.Join(",", new[] { first, weapon }.Concat(RivalRules.Skills(role).Skip(1)).Select(c => (int)c)) : $"{(int)first},{(int)weapon}";
+        __0 = $"store|{args[1]}|{preview}|{stats.Str}|{stats.Dex}|{stats.Agi}|{stats.Mag}|1";
     }
 
     private static void ChoiceDescription(string __0, ref string __result)
@@ -316,6 +325,7 @@ public sealed partial class RivalMod
             "PartnerHeroExplain" => Rival.Outcast,
             "PartnerWarriorExplain" => Rival.Villainess,
             "PartnerMageExplain" => Rival.Dropout,
+            "PartnerPriestExplain" => Rival.Held,
             _ => Rival.None
         };
         if (role != Rival.None) __result = SelectionDescription(role);
@@ -326,6 +336,7 @@ public sealed partial class RivalMod
         Rival.Outcast => "魔剑命中时夺取强化。前排可准备抢夺，让下次武器攻击夺取敌人武器，仍受不可夺取限制。<BR><BR>每次出手直接伤害合计最多 30，间接伤害不限。击败赫德夺舍的士兵后解除。",
         Rival.Villainess => "用人偶之线从远处攻击。<BR><BR>「对战士的爱」让全体敌人燃烧、中毒，同时恢复自己的生命。施放前生命低于 70% 时不消耗行动。",
         Rival.Dropout => "用魔力法典为同伴提供格挡。<BR><BR>「法典」能为指定友方施加结界，施法后自己会变得脆弱。",
+        Rival.Held => "<line-height=115%>独自操控另一名士兵。<BR>每轮一次基础行动。<BR><BR>消耗生命分裂，吞噬分裂体<BR>恢复生命、增强本场力量。<BR>捕食形态提高吞噬回复，<BR>但受到的直接伤害增加 50%。</line-height>",
         _ => ""
     };
 
@@ -356,11 +367,11 @@ public sealed partial class RivalMod
                 }
                 mod.lastChoiceDescription = text;
             }
-            var sprite = mod.FindArt("dot/dot_" + RivalRules.Id(role));
+            var sprite = role == Rival.Held ? mod.HeldUi.Dot(mod.GetHeldBodyLookType()) : mod.FindArt("dot/dot_" + RivalRules.Id(role));
             if (sprite != null && portrait.overrideSprite != sprite) portrait.overrideSprite = sprite;
             return;
         }
-        if (portrait.overrideSprite?.name.StartsWith("rivals/dot/", StringComparison.Ordinal) == true)
+        if (portrait.overrideSprite?.name.StartsWith("rivals/dot/", StringComparison.Ordinal) == true || portrait.overrideSprite?.name.StartsWith("held/", StringComparison.Ordinal) == true)
             portrait.overrideSprite = null;
         if (mod.lastChoiceName != null && label.text == mod.lastChoiceName)
             label.text = mod.unmodifiedChoiceName ?? "";

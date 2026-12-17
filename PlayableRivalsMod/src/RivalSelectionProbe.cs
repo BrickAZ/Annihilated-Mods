@@ -135,10 +135,10 @@ public sealed partial class RivalMod
         priestTrigger.InvokePointerEnter();
         float priestDeadline = Time.realtimeSinceStartup + 4;
         while (Time.realtimeSinceStartup < priestDeadline &&
-            (portrait.overrideSprite?.name != "dot_priest" || preview.presenter?.cardDisplay?.itemData?.id != -501))
+            (portrait.overrideSprite?.name?.StartsWith("held/ui/dot/", StringComparison.Ordinal) != true || preview.presenter?.cardDisplay?.itemData?.id != (int)Card.HeldEating))
             yield return null;
-        if (header.text != "僧侣" || portrait.overrideSprite?.name != "dot_priest" ||
-            preview.presenter?.cardDisplay?.itemData?.id != -501)
+        if (header.text != "赫德" || portrait.overrideSprite?.name?.StartsWith("held/ui/dot/", StringComparison.Ordinal) != true ||
+            preview.presenter?.cardDisplay?.itemData?.id != (int)Card.HeldEating)
         {
             LoggerInstance.Error($"RIVALS SMOKE FAILED priest profile: {header.text} | {portrait.overrideSprite?.name} | {preview.presenter?.cardDisplay?.itemData?.id}");
             yield break;

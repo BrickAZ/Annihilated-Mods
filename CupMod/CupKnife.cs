@@ -113,17 +113,17 @@ public sealed partial class CupMod
         {
             switch (line)
             {
-                case 2248:
+                case 2254:
                     stolenSlot = 0;
                     stolenItem = null;
                     waitingForStolenItem = false;
                     break;
-                case 2289:
-                case 2316:
+                case 2295:
+                case 2322:
                     waitingForStolenItem = knifeContext == null && Read("timing") == "battle" &&
                         Read("actionUserId") is "player" or "partner";
                     break;
-                case 2322:
+                case 2328:
                     PrepareKnifeFollowup(command.Cast<Gosub>());
                     break;
             }

@@ -141,16 +141,16 @@ public sealed partial class CupMod
             return true;
         if (spot.ScriptName != "Battle") return false;
         // The back slot is empty. The synchronized hero skill cannot hand off to an excluded soldier.
-        if (spot.LineIndex is 1665 or 1666 || soloExcluded == "player" && spot.LineIndex is 1498 or 2577)
+        if (spot.LineIndex is 1666 or 1667 || soloExcluded == "player" && spot.LineIndex is 1499 or 2578)
             return true;
-        return spot.LineIndex == 4749 && Read("actionTargetId") == soloExcluded;
+        return spot.LineIndex == 4750 && Read("actionTargetId") == soloExcluded;
     }
 
     private bool ForceSoloCommand(Command command)
     {
         if (soloExcluded.Length == 0) return false;
         var spot = command.PlaybackSpot;
-        if (spot.ScriptName == "Battle" && spot.LineIndex == 1974 && soloExcluded == "player" && Settings.HarshTraining)
+        if (spot.ScriptName == "Battle" && spot.LineIndex == 1975 && soloExcluded == "player" && Settings.HarshTraining)
             return true;
         return spot.ScriptName == "Action" && spot.LineIndex is 282 or 283 &&
             Read("actionTargetId") == soloExcluded && ((spot.LineIndex == 282) == (Read("actionTargetArray").Length > 0));
@@ -171,11 +171,11 @@ public sealed partial class CupMod
         if (SoloSmoke) RecordSoloSmokeCommand(script, line);
         if (script == "Battle")
         {
-            if (line == 1128) EnterSoloBattle();
+            if (line == 1129) EnterSoloBattle();
             // Restore the narrative roster before the native victory experience distribution.
-            if (line is 5050 or 5270) RestoreSoloBattle();
+            if (line is 5051 or 5272) RestoreSoloBattle();
             if (soloExcluded.Length == 0) return;
-            if (line == 4828 && soloExcluded == "player" && (Number("partnerHealth") <= 0 || Number("partnerDeath") > 0))
+            if (line == 4829 && soloExcluded == "player" && (Number("partnerHealth") <= 0 || Number("partnerDeath") > 0))
             {
                 var gosub = command.Cast<Gosub>();
                 var original = gosub.Path;
@@ -188,34 +188,34 @@ public sealed partial class CupMod
             }
             switch (line)
             {
-                case 1821:
+                case 1822:
                     soloNativeDreakOffered = false;
                     break;
-                case 1974 when soloExcluded == "player":
+                case 1975 when soloExcluded == "player":
                     soloNativeDreakOffered = true;
                     break;
-                case 1489 when soloExcluded == "player":
+                case 1490 when soloExcluded == "player":
                     ReplaceSoloCondition(command, "false");
                     break;
-                case 1624:
+                case 1625:
                     ReplaceSoloCondition(command, "false");
                     break;
-                case 4884 when soloExcluded == "partner":
+                case 4883 when soloExcluded == "partner":
                     // An excluded priest cannot resurrect the sole soldier.
                     ReplaceSoloCondition(command, "false");
                     break;
-                case 1967 when soloExcluded == "player":
+                case 1968 when soloExcluded == "player":
                     ReplaceSoloCondition(command, "turnCharacter==\"partner\"");
                     break;
-                case 2717 or 2732 or 4005:
+                case 2718 or 2733 or 4006:
                     ReplaceSoloCondition(command, "true");
                     break;
-                case 3497:
+                case 3498:
                     // The native block increments actionCount and goes to NextAction. The native
                     // action-free and phase-transition branches above it still take precedence.
                     ReplaceSoloCondition(command, Settings.InheritDisabledAction ? "actionCount==1" : "false");
                     break;
-                case 1377 or 3524 when soloExcluded == "player":
+                case 1378 or 3525 when soloExcluded == "player":
                     if (soloCommandRestore.ContainsKey(command.Pointer)) break;
                     var target = command.Cast<SetCustomVariable>();
                     var original = target.Expression;
@@ -228,7 +228,7 @@ public sealed partial class CupMod
         if (script == "Action")
         {
             // The game builds group targets before it calls the incoming single-target resolver.
-            if (line == 2222 && soloExcluded.Length > 0)
+            if (line == 2228 && soloExcluded.Length > 0)
                 vars!.SetVariableValue("aliveAllyList", Number(SoloActor + "Death") > 0 ? "" : SoloActor);
             if (line == 252 && soloExcluded.Length > 0)
             {

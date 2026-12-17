@@ -1,2 +1,6 @@
 * text=auto eol=lf
 *.cmd text eol=crlf
+
+# Keep the resource bytes identical to those embedded in the DLL.
+/PlayableRivalsMod/src/NativeArt/held/*.json -text whitespace=cr-at-eol
+/GalleryMod export-ignore

@@ -159,7 +159,8 @@ try {
     $package = (Get-Content -LiteralPath $packageFile -Raw).Trim()
     $packageFiles = switch ($package) {
         'cup' { 'Mods/AnnihilatedCup.dll'; 'Mods/AnnihilatedRoomRetry.dll'; 'Launch-Cup.cmd' }
-        'gallery' { 'Mods/AnnihilatedGallery.dll' }
+        'priest-ears' { 'Mods/AnnihilatedPriestCatEars.dll' }
+        'story-skip' { 'Mods/AnnihilatedStorySkip.dll' }
         'room-retry' { 'Mods/AnnihilatedRoomRetry.dll' }
         'attack-mode' { 'Mods/AnnihilatedAttackModeSwitch.dll' }
         'save-slot' { 'Mods/SaveSlotUnlimiter.dll' }
@@ -188,7 +189,7 @@ try {
     Assert-GameFiles $game
     Write-Host '游戏文件检查通过。'
 
-    if ($package -in @('cup', 'gallery', 'save-slot', 'playable-rivals')) {
+    if ($package -in @('cup', 'priest-ears', 'story-skip', 'save-slot', 'playable-rivals')) {
         Assert-SupportedBuild $game
     }
 

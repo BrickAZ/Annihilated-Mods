@@ -33,21 +33,21 @@ public sealed partial class RivalMod
         HandleDamageCap(command, script, line);
         if (script == "Action")
         {
-            if (line == 778 && IsRivalBattle) ShieldParty();
+            if (line == 782 && IsRivalBattle) ShieldParty();
             return;
         }
         if (script != "Battle") return;
 
-        if (line == 47) ResetBattle(true);
-        if (line == 4977) ResetBattle(false);
+        if (line == 48) ResetBattle(true);
+        if (line == 4978) ResetBattle(false);
         if (!IsRivalBattle) return;
 
         // Repair older saves before building the forced hand, or when resuming a hand already on screen.
-        if (line is 1879 or 2286) RepairFinaleArmor();
+        if (line is 1880 or 2287) RepairFinaleArmor();
 
         switch (line)
         {
-            case 1128:
+            case 1129:
                 if (smokeSkills && Round == 1) Write("turnCount", 4);
                 else if (smokeRobbery && Round == 1) Write("turnCount", 2);
                 Write(FloorKey, UnlockedFloor);
@@ -58,10 +58,10 @@ public sealed partial class RivalMod
                     Write("rivalsBarrierBlock", 0);
                 }
                 break;
-            case 1879 when BattleRival == Rival.Villainess:
+            case 1880 when BattleRival == Rival.Villainess:
                 ClearWarriorCombatState();
                 break;
-            case 1610:
+            case 1611:
                 if (Role == Rival.Outcast && LastUsed(Card.Switch) > 0 && LastUsed(Card.Switch) < Round &&
                     Number("rivalsDaggerRound") != Round && !Flag("partnerDeath"))
                 {
@@ -69,44 +69,52 @@ public sealed partial class RivalMod
                     Write("partnerStateActionPlus", Number("partnerStateActionPlus") + 1);
                 }
                 break;
-            case 2060 when Read("turnCharacter") == "partner":
+            case 2061 when Read("turnCharacter") == "partner":
                 // Some scripted phases send the partner straight to the default weapon.
                 RefreshCards();
                 UpdateStealEffects();
                 Write("defaultActionNumber", (int)RivalRules.FormFor(Role, Round, LastUsed(Card.Switch), NoMagic));
                 break;
-            case 2286 when NoMagic && Read("turnCharacter") == "partner" && Number("selectCommand") > 0:
+            case 2287 when NoMagic && Read("turnCharacter") == "partner" && Number("selectCommand") > 0:
                 var set = Engine.GetService<ItemService>().GetItemBySlotNumber(Number("selectCommand"))?.battleActionSetData;
                 if (set != null && set.actionNames.Length > 0 &&
                     Enumerable.Range(0, set.actionNames.Length).All(index => set.IsMagic(index)))
                     Write("cantUse", 1);
                 break;
-            case 2319 when Read("turnCharacter") == "partner":
+            case 2320 when Read("turnCharacter") == "partner":
                 RefreshCards();
                 UpdateStealEffects();
                 Write("rivalsConsumeSteal", BattleRival == Rival.Outcast && StealPrepared &&
                     IsWeaponAttack(Engine.GetService<ItemService>().GetItemBySlotNumber(Number("selectCommand"))) ? 1 : 0);
                 Write("rivalsCommittedCard", TryCard(Number("selectCommand"), out var selected) ? (int)selected : 0);
+                if (IsHeldBattle)
+                {
+                    int serial = Number(HeldKey + "ActionSerial") + (Flag(HeldKey + "ActionOpen") ? 0 : 1);
+                    Write(HeldKey + "ActionSerial", serial);
+                    Write(HeldKey + "ActionOpen", 1);
+                    if (IsHeldCard(selected)) CommitHeldCard(selected, serial);
+                }
                 break;
-            case 2358 when HasCommittedModAction():
+            case 2359 when HasCommittedModAction():
                 OverrideCondition(command, "true");
                 break;
-            case 2360 when HasCommittedModAction():
+            case 2361 when HasCommittedModAction():
                 // Keep the native item setup and end-of-action bookkeeping, skipping the placeholder action.
                 var finishAction = command.Cast<Goto>();
                 var path = finishAction.Path;
                 commandRestore[command.Pointer] = () => finishAction.Path = path;
                 finishAction.Path = new NamedString("Battle", "ActionOwariEnsyutuEnd");
                 break;
-            case 2937 when BattleRival == Rival.Villainess && Read("turnCharacter") == "partner":
+            case 2938 when BattleRival == Rival.Villainess && Read("turnCharacter") == "partner":
                 // Keep the route's learn flag for the story and suppress its original combat effect.
                 OverrideCondition(command, "false");
                 break;
-            case 3354 when BattleRival == Rival.Villainess:
-            case 3535 or 3567 when BattleRival == Rival.Outcast:
+            case 3355 when BattleRival == Rival.Villainess:
+            case 3536 or 3568 when BattleRival == Rival.Outcast:
                 OverrideCondition(command, "false");
                 break;
-            case 3468:
+            case 3469:
+                if (IsHeldBattle) Write(HeldKey + "ActionOpen", 0);
                 if (Read("turnCharacter") == "partner" && Flag("rivalsConsumeSteal"))
                 {
                     Write(StealKey, 0);
@@ -190,7 +198,7 @@ public sealed partial class RivalMod
         }
     }
 
-    private bool Ready(Card card) => (card != Card.Armor || !ArmorLockedInFinale) &&
+    private bool Ready(Card card) => (!IsHeldCard(card) || CanCommitHeldCard(card)) && (card != Card.Armor || !ArmorLockedInFinale) &&
         RivalRules.CanUse(card, UnlockedFloor, Round, LastUsed(card), Read("forwardCharacter") == "partner", NoMagic);
 
     private bool HasCommittedModAction() => Read("turnCharacter") == "partner" &&
@@ -203,6 +211,9 @@ public sealed partial class RivalMod
             Read("turnCharacter") != "partner" || Number("selectCommand") != (int)card) return;
         Write("rivalsCommittedCard", 0);
         Write("rivalsSwordHit", 0);
+        // Held commits at action start and owns refund/transaction recovery.
+        // The legacy completion path must not reapply a refunded cooldown.
+        if (IsHeldCard(card)) return;
         if (card is Card.Sword or Card.Dagger)
         {
             Write(StealKey, 0);
@@ -370,7 +381,7 @@ public sealed partial class RivalMod
 # Cards
 @goto Battle.Magics if:turnCharacter!="partner"
 """).AppendLine();
-        foreach (var role in new[] { Rival.Outcast, Rival.Villainess, Rival.Dropout })
+        foreach (var role in new[] { Rival.Outcast, Rival.Villainess, Rival.Dropout, Rival.Held })
         {
             text.AppendLine($"@if rivalsRole==\"{RivalRules.Id(role)}\"");
             foreach (var card in RivalRules.Skills(role))
@@ -416,6 +427,42 @@ public sealed partial class RivalMod
 @set rivalsDollCount-=1
 @set rivalsDollHp=0 if:rivalsDollCount<=0
 @gosub Battle.TurnEndEffectsLoop
+@return
+
+# HeldDefeat
+@if partnerHealth<=0&&battleTarget!="priest"
+    @set fatalSurvivalItemSlot=FindFatalSurvivalItemSlot()
+    @if fatalSurvivalItemSlot>0
+        @set partnerHealth=1;partnerDeath=0
+        @set breakItemNumber=fatalSurvivalItemSlot
+        @set forceItemBreak=true
+        @gosub BreakItem
+        @goto .HeldDefeat
+    @endif
+@endif
+@gosub Battle.PriestFinalClearPlayerDeathHandled if:battleTarget=="priest"
+@gosub Battle.PriestFinalTryCurseRecoveryBeforeDeath if:battleTarget=="priest"&&xPriestFinalRoute=="priest"&&xPriestFinalSlot>0
+@return if:partnerHealth>0
+@gosub Battle.PriestFinalAddSelfContradiction if:battleTarget=="priest"&&xPriestFinalSlot>0&&xSwitchPriestFinalPlayerDeathHandled!=1
+@gosub Battle.PriestFinalPlayerDeathTextCheck if:battleTarget=="priest"&&xPriestFinalSlot>0&&xSwitchPriestFinalCurseShortageGameOver!=1
+@set tempTarget="partner"
+@gosub Func.Death
+@stopBgm fade:3 wait:false
+@battleCharacterSprite mini state:"taore" position:"front" characterId:"{GetCharacterLookId(tempTarget)}"
+@print "赫德倒下了。" isTrans:false
+@resetBeforeGosub
+@gosub Battle.FinishBattleStatus
+@goto GameOver
+
+# HeldEatingStart
+@set actionUserId="partner"
+@gosub Battle.SlimeNyoroAbsorbPresentation
+@return
+
+# HeldEatingEnd
+@despawn SlimeNyoroAbsorb
+@set xSwitchSlimeNyoroAbsorbActive=0
+@battleCharacterSprite show characterId:"priest" state:"wait" position:"front"
 @return
 """);
         return text.ToString();

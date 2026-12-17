@@ -143,7 +143,7 @@ public sealed partial class RivalMod
             deadline = Time.realtimeSinceStartup + 9;
             while (Time.realtimeSinceStartup < deadline &&
                    (Read("turnCharacter") != expected || player!.PlaybackSpot.ScriptName != "Battle" ||
-                    player.PlaybackSpot.LineIndex != 2140 || !Flag("isOrderChangeable")))
+                    player.PlaybackSpot.LineIndex != 2141 || !Flag("isOrderChangeable")))
                 yield return null;
             yield return new WaitForSecondsRealtime(0.35f);
 

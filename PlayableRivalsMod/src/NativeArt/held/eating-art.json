@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "bodyState": "wait1",
+  "nativeFrameSeconds": 0.1,
+  "rootSize": [
+    850,
+    500
+  ],
+  "exportSize": [
+    1650,
+    1700
+  ],
+  "exportRoot": [
+    825,
+    650
+  ],
+  "attachments": {
+    "1": [
+      -20,
+      185
+    ],
+    "2": [
+      0,
+      185
+    ]
+  },
+  "frames": [
+    {
+      "state": "skillCa1",
+      "letter": "a",
+      "duration": 0.1,
+      "width": 56.0,
+      "height": 57.4,
+      "file": "eating/layers/a.png",
+      "bounds": [
+        739,
+        451,
+        834,
+        535
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "2d1074444c615dc0c0c77398353232d5a7fc70e2ca1eb5a383db78e66ae7b560",
+      "baseX": 774.0
+    },
+    {
+      "state": "skillCb1",
+      "letter": "b",
+      "duration": 0.1,
+      "width": 198.79999999999998,
+      "height": 291.2,
+      "file": "eating/layers/b.png",
+      "bounds": [
+        147,
+        186,
+        875,
+        1283
+      ],
+      "textureSize": [
+        1086,
+        1448
+      ],
+      "sha256": "235a826ae5954009bed371fb6eb2fa3dd3ec552fccc4bdd5cbf87c7beb57b0e0",
+      "baseX": 553.0
+    },
+    {
+      "state": "skillCc1",
+      "letter": "c",
+      "duration": 0.1,
+      "width": 336.0,
+      "height": 280.0,
+      "file": "eating/layers/c.png",
+      "bounds": [
+        447,
+        232,
+        1120,
+        807
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "31aeacc3eda7c25f791e385dd964f96b0964fa3298d19b0b3c457ba4d92746ee",
+      "baseX": 789.0
+    },
+    {
+      "state": "skillCd1",
+      "letter": "d",
+      "duration": 0.1,
+      "width": 484.4,
+      "height": 431.2,
+      "file": "eating/layers/d.png",
+      "bounds": [
+        308,
+        78,
+        1244,
+        932
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "6616dbd0c1ec713a4d9e624cdf6807bdba2adf3ba39438fa1edc5924ac41c154",
+      "baseX": 777.0
+    },
+    {
+      "state": "skillCe1",
+      "letter": "e",
+      "duration": 0.1,
+      "width": 376.59999999999997,
+      "height": 375.2,
+      "file": "eating/layers/e.png",
+      "bounds": [
+        426,
+        93,
+        1141,
+        906
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "10096fbd11508e4debc1b9b5c087e83214d4c08bd95538c4f99f9ca6f4ae65f0",
+      "baseX": 789.0
+    },
+    {
+      "state": "skillCf1",
+      "letter": "f",
+      "duration": 0.1,
+      "width": 419.29999999999995,
+      "height": 402.5,
+      "file": "eating/layers/f.png",
+      "bounds": [
+        349,
+        90,
+        1175,
+        918
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "bac1ff2bd618c1e49e4bc257528744617d66c323d6b15fcf1e0fdb293999b607",
+      "baseX": 786.0
+    },
+    {
+      "state": "skillCg1",
+      "letter": "g",
+      "duration": 0.1,
+      "width": 445.9,
+      "height": 413.0,
+      "file": "eating/layers/g.png",
+      "bounds": [
+        402,
+        109,
+        1172,
+        861
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "33f2e5c31c28a7dbbc7e33068076941a5a9cc09984f5b114350af65e73dc59c1",
+      "baseX": 763.0
+    },
+    {
+      "state": "skillCh1",
+      "letter": "h",
+      "duration": 0.1,
+      "width": 557.1999999999999,
+      "height": 395.5,
+      "file": "eating/layers/h.png",
+      "bounds": [
+        318,
+        108,
+        1330,
+        778
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "f2a2b517af47c17398cb66c8c3fef7d4d246eb3a5cb0533bc1745649f782b23d",
+      "baseX": 778.0
+    },
+    {
+      "state": "skillCi1",
+      "letter": "i",
+      "duration": 0.1,
+      "width": 358.4,
+      "height": 357.0,
+      "file": "eating/layers/i.png",
+      "bounds": [
+        524,
+        205,
+        1051,
+        741
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "720ad54eee795283d37e0fbee7ed61f38a46ef07bc01bd2919b1e05ee11eeb9c",
+      "baseX": 792.0
+    },
+    {
+      "state": "skillCj1",
+      "letter": "j",
+      "duration": 0.1,
+      "width": 344.4,
+      "height": 378.0,
+      "file": "eating/layers/j.png",
+      "bounds": [
+        458,
+        129,
+        1046,
+        867
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "9f0c92df08bcbbeff6f339f31d4e97432c039180a1542081f8381b7ff66ac4e8",
+      "baseX": 833.0
+    },
+    {
+      "state": "skillCk1",
+      "letter": "k",
+      "duration": 0.1,
+      "width": 125.99999999999999,
+      "height": 259.0,
+      "file": "eating/layers/k.png",
+      "bounds": [
+        379,
+        273,
+        719,
+        1332
+      ],
+      "textureSize": [
+        1060,
+        1484
+      ],
+      "sha256": "9274cfd18eb8141a6faf1a7fbddefda205a63b6e4626ffbab2555028d5795774",
+      "baseX": 486.0
+    },
+    {
+      "state": "skillCl1",
+      "letter": "l",
+      "duration": 0.1,
+      "width": 70.0,
+      "height": 84.0,
+      "file": "eating/layers/l.png",
+      "bounds": [
+        747,
+        437,
+        830,
+        564
+      ],
+      "textureSize": [
+        1573,
+        1000
+      ],
+      "sha256": "b6e395ab765477317096927cb8616d6d1aa990e7beeb5505ad4e0c793058fd0a",
+      "baseX": 788.0
+    },
+    {
+      "state": "skillCm1",
+      "letter": "m",
+      "duration": 0.1,
+      "width": 0.0,
+      "height": 0.0,
+      "file": null
+    }
+  ]
+}

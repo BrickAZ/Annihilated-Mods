@@ -52,8 +52,10 @@ public sealed partial class RivalMod
 
     private static void LoadRivalLearnedSkillIcon(IconTextListRow __instance, IconTextListEntry __0)
     {
-        if (active is not { } mod || !TryCard(__0?.Id, out var card) ||
-            NewIcon(card) is not { } artKey || mod.FindArt(artKey) is not { } sprite) return;
+        if (active is not { } mod || !TryCard(__0?.Id, out var card)) return;
+        var sprite = IsHeldCard(card) ? mod.HeldUi.Icon(HeldIconKey(card, mod.HeldPredation)) :
+            NewIcon(card) is { } artKey ? mod.FindArt(artKey) : null;
+        if (sprite == null) return;
         var icon = __instance.icon;
         if (icon == null) return;
         icon.sprite = sprite;

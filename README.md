@@ -8,29 +8,32 @@ Unofficial mods for Annihilated. Preview enemy attacks and retry fights with F9.
 
 ## Downloads
 
-The [v1.0.6](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/v1.0.6) game installers target Windows x64, Steam Build `26845264`, and MelonLoader 0.7.3. Each mod has its own package.
+[v1.0.7](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/v1.0.7) · Windows x64 · Steam Build `27471082` · MelonLoader 0.7.3
+
+| Installer | Changes | Guide |
+| --- | --- | --- |
+| [Playable Rivals v0.1.20](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-PlayableRivals-Build27471082-Online.zip) | Updates combat, life steal and the final boss. Held keeps one base action per round. | [Guide](PlayableRivalsMod/README.md) |
+| [Cup v0.5.6](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-Cup-Build27471082-Online.zip) | Updates starting rules, combat and result checks. Includes F9 Room Retry and the referee tool. | [Guide](CupMod/INSTALL.en.md) |
+| [Priest Cat Ears v0.1.6](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-PriestCatEars-Build27471082-Online.zip) | Adds cat ears to the Priest’s portraits and battle poses on the new build. | [Guide](PriestCatEarsMod/README.md) |
+| [Story Skip v1.0.1](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-StorySkip-Build27471082-Online.zip) | **Optional.** Skips story battles automatically. Leave this out if you want to fight. | [Guide](StorySkipMod/README.md) |
+| [SaveSlotUnlimiter v1.25](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Annihilated-SaveSlotUnlimiter-Build27471082-Online.zip) | Installer update only. If you have the adapted v1.25 DLL, keep it. | [Guide](SaveSlotUnlimiter/README.md) |
+
+[Offline referee](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/Cup-Referee.html) · [SHA-256](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.7/SHA256SUMS.txt)
+
+Start a new save for Playable Rivals. Select the Outcast, Villainess, Dropout or Held in the Hero, Warrior, Mage or Priest slot respectively. Use manual saves outside combat.
 
 > **Story Replay & CG Gallery is deprecated.** Maintenance has ended. Older releases are kept for reference. To uninstall, close the game and remove `Mods/AnnihilatedGallery.dll`. Keep `UserData/AnnihilatedGallery/` if you want to retain cached images.
 
-### Everyday play
+### Previous releases and references
 
-| What you want to do | Download | Guide |
+The links below point to older releases. Check each package for its supported game build.
+
+| Feature | Download | Guide |
 | --- | --- | --- |
 | See the next attack's damage per hit and hit count, or hover to see available moves | [Enemy Intent Display v0.2.0](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-EnemyIntent-Build26845264-Online.zip) | [Guide](EnemyIntentMod/README.md) |
 | Press F9 to restart the current fight | [F9 Room Retry](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-RoomRetry-Build26845264-Online.zip) | [Chinese guide](RoomRetryMod/使用说明.md) |
 | Use the settings menu to switch between QTE and probability-based attacks during a fight. The change applies on the next attack | [Attack Mode Switch](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-AttackModeSwitch-Build26845264-Online.zip) | [Chinese guide](AttackModeSwitchMod/使用说明.txt) |
-| Expand to 300 slots, with one autosave and 299 manual slots | [SaveSlotUnlimiter v1.25](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-SaveSlotUnlimiter-Build26845264-Online.zip) | [Chinese guide](SaveSlotUnlimiter/README.md) |
 | Get an extra weapon fusion option at bonfires when you have the right materials | [Standalone Bonfire Fusion](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-BonfireFusion-Build26845264-Online.zip) | In the ZIP |
-
-SaveSlotUnlimiter also supports Build `26705080`. Its installer backs up the previous DLL when upgrading.
-
-### Playable Rivals
-
-Play as the Outcast, Villainess, or Dropout in the Hero, Warrior, and Mage companion slots, with signature weapons, floor-unlocked skills, portraits, and battle art. Version 0.1.16 adds the Outcast's 30-point direct-damage cap until the possessed-soldier boss is defeated.
-
-[Download Playable Rivals v0.1.16](https://github.com/BrickAZ/Annihilated-Mods/releases/tag/playable-rivals-v0.1.16) · [English guide](PlayableRivalsMod/README.md) · [中文说明](PlayableRivalsMod/README.zh-CN.md)
-
-Use the [Playable Rivals one-click ZIP](https://github.com/BrickAZ/Annihilated-Mods/releases/download/playable-rivals-v0.1.16/Annihilated-PlayableRivals-v0.1.16-Build26845264-Online.zip): extract it fully, run `Install.cmd`, then start a new save. Missing prerequisites are installed automatically and replaced DLLs are backed up. Supports Steam Build `26845264`; the manual DLL package is also available. Mod-added text is currently Chinese.
 
 ### PNG Texture Override and Texture Editor
 
@@ -38,16 +41,7 @@ Use the [Playable Rivals one-click ZIP](https://github.com/BrickAZ/Annihilated-M
 - The standalone editor installs the texture mod and any missing prerequisites after you select the game folder. Previewing or exporting original textures requires the local art export folder. [Texture Editor v1.1.2 (standalone EXE)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/AnnihilatedTextureEditor-v1.1.2.exe) · [Chinese guide](TextureOverrideMod/README.md)
 - Install the ready-made replacement for the dragon sprite and Dragon Eye icon. [Nailong Skin (ZIP)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-DragonSkin-Build26845264-Installer2-Online.zip)
 
-### Cup and reference files
-
-| What you want to do | Download |
-| --- | --- |
-| Run a tournament with shared rules and a target ending or boss | [Cup v0.5.5 (ZIP)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Cup-Build26845264-Online.zip) |
-| Review results offline and export provisional rankings | [Offline Cup referee (HTML)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Cup-Referee.html) |
-| Look up story branches and ending requirements | [Route and ending guide (Simplified Chinese HTML)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Route-Guide-zh-CN.html) |
-| Look up art entries added or updated in this build | [Art index (CSV)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Art-Index-Build26845264.csv) |
-
-[Asset SHA-256 checksums](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/SHA256SUMS.txt)
+[Route and ending guide (Simplified Chinese HTML)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Annihilated-Route-Guide-zh-CN.html) · [Art index (CSV)](https://github.com/BrickAZ/Annihilated-Mods/releases/download/v1.0.6/Art-Index-Build26845264.csv)
 
 ## Download and install
 
@@ -84,7 +78,7 @@ $gameRoot = (Read-Host 'Path to the game folder').Trim().Trim('"')
 ./scripts/Build-Releases.ps1 -GameRoot $gameRoot
 ```
 
-By default the script builds six in-game mod projects and the texture editor, then writes seven installers and `SHA256SUMS.txt` to `dist/`. The save-slot package uses the authorized adapted DLL in this repository. To include the Nailong and standalone Bonfire packages, pass the published manual skin ZIP as `-DragonSkinArchive` and the standalone Bonfire DLL as `-BonfireDll`. The script verifies both inputs by SHA-256.
+The script writes the five installers above and `SHA256SUMS.txt` to `dist/`. Cup includes Room Retry and the offline referee. Use `-Package` to select other projects. The save-slot package uses the authorized adapted DLL in this repository. To include the Nailong and standalone Bonfire packages, pass the published manual skin ZIP as `-DragonSkinArchive` and the standalone Bonfire DLL as `-BonfireDll`. The script verifies both inputs by SHA-256.
 
 To build only the Cup, use `$gameRoot` from the same PowerShell window.
 
@@ -92,12 +86,13 @@ To build only the Cup, use `$gameRoot` from the same PowerShell window.
 dotnet build ./CupMod/AnnihilatedCup.csproj -c Release "-p:GameRoot=$gameRoot"
 ```
 
-These three logic checks run without the game and also run on GitHub Actions.
+These four logic checks run without the game and also run on GitHub Actions.
 
 ```powershell
 dotnet run --project ./CupMod/Checks/Checks.csproj
 dotnet run --project ./RoomRetryMod/tests/RoomRetry.Tests.csproj
 dotnet run --project ./EnemyIntentMod/tests/Rows/Rows.csproj
+dotnet run --project ./PlayableRivalsMod/Checks/Checks.csproj
 ```
 
 ## Credits and dependencies

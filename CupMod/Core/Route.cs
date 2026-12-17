@@ -101,7 +101,7 @@ internal sealed record Route(string Id, string Partner, string Name, string Engl
             "Scenario_Warrior1" when line is >= 1540 and <= 1544 => (line == 1541) == (Id == "warriorKill"),
             "Scenario_Warrior2" when line is 3485 or 3486 => line == (Box ? 3485 : 3486),
             "Scenario_Warrior2" when line is 3516 or 3517 => line == (Box ? 3516 : 3517),
-            "Scenario_Warrior3" when line is 1436 or 1437 => line == (Id == "dropout_warrior" ? 1437 : 1436),
+            "Scenario_Warrior3" when line is 1437 or 1438 => line == (Id == "dropout_warrior" ? 1438 : 1437),
             "Scenario_Warrior5" when line is 1148 or 1149 =>
                 line == ((Id is "warriorAfterGlitch" or "warriorGlitchBad") && !returned ? 1149 : 1148),
             "Scenario_Priest3" when line is >= 1164 and <= 1166 =>

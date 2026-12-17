@@ -18,10 +18,10 @@ namespace CupCompetition;
 
 public sealed partial class CupMod : MelonMod
 {
-    public const string Version = "0.5.5";
-    internal const int GameBuild = 26845264;
-    internal const string BuildHash = "AB27FAA27ABF2AE18431C1586662C0B4720F7F59DACEAF6399B6B5BB9F2C8E39";
-    internal const string CatalogHash = "004a514c06f1f4a7563e5f75c24d55e4";
+    public const string Version = "0.5.6";
+    internal const int GameBuild = 27471082;
+    internal const string BuildHash = "04C032C6565DC551798BC889CA877C132C803F8F82D85B538BBC0390AB0A19C6";
+    internal const string CatalogHash = "6d8d095d9b1db94da1068a04d69a0e5f";
     internal const string ModeVariable = "xSwitchGameCursorOperationMode";
     private const string RoomRetrySlot = "AnnihilatedRoomRetryCheckpoint";
     private const string Profile = "AnnihilatedCup";
@@ -478,7 +478,7 @@ public sealed partial class CupMod : MelonMod
     private static bool KeepChoice(CupMod cup, Command command)
     {
         var spot = command.PlaybackSpot;
-        bool isOpening = !cup.explorationStarted && spot.ScriptName == "Opening" && spot.LineIndex is 255 or 256;
+        bool isOpening = !cup.explorationStarted && spot.ScriptName == "Opening" && spot.LineIndex is 257 or 258;
         bool autoConfirm = cup.Settings.FastStory && !cup.explorationStarted && cup.Target is { Partner: not "common" } &&
             spot.ScriptName == "Opening3" && IsStartingConfirmation(spot.LineIndex);
         if (isOpening || autoConfirm) return false;
@@ -520,9 +520,9 @@ public sealed partial class CupMod : MelonMod
         }
         var spot = __instance.PlaybackSpot;
         if (cup.Settings.HarshTraining && spot.ScriptName == "Battle" &&
-            (spot.LineIndex is 1974 or 2058 || cup.IsTrainingKickChoice && spot.LineIndex is 1908 or 1913 or 1921))
+            (spot.LineIndex is 1975 or 2059 || cup.IsTrainingKickChoice && spot.LineIndex is 1909 or 1914 or 1922))
         {
-            __result = spot.LineIndex == 2058;
+            __result = spot.LineIndex == 2059;
             return false;
         }
         if (cup.openingDeathInProgress && spot.ScriptName == "GameOver")
@@ -549,7 +549,7 @@ public sealed partial class CupMod : MelonMod
         bool skip = spot.ScriptName switch
         {
             // The Cup has a fixed player setup and starts without the tutorial battle.
-            "Opening" when spot.LineIndex is 249 or 250 or 257 or >= 293 and <= 310 => true,
+            "Opening" when spot.LineIndex is 251 or 252 or 259 or >= 295 and <= 312 => true,
             "Opening" or "Opening2" when cup.Settings.FastStory => type is nameof(PrintText) or nameof(Wait) or nameof(ImpulseDisplay),
             "Opening3" when cup.Settings.FastStory => type is nameof(PrintText) or nameof(Wait) or nameof(ImpulseDisplay)
                 || (cup.Target is { Partner: not "common" } && type == nameof(Stop) && IsStartingConfirmation(spot.LineIndex)),
@@ -697,7 +697,7 @@ public sealed partial class CupMod : MelonMod
             cutsceneCommand = IsLockedPresentation(command, commandType, waitMode) ? command.Pointer : IntPtr.Zero;
             dialogueCommand = commandType == nameof(PrintText) || waitMode?.StartsWith("i", StringComparison.Ordinal) == true
                 ? command.Pointer : IntPtr.Zero;
-            if (!startRedirected && script == "First" && line == 285)
+            if (!startRedirected && script == "First" && line == 286)
             {
                 RedirectCupStart(command.Cast<Goto>());
             }
@@ -747,7 +747,7 @@ public sealed partial class CupMod : MelonMod
                 seededTiles++;
             }
 
-            if ((script == "GameOver" && line == 0 && !openingDeathInProgress || script == "Opening" && line == 388) &&
+            if ((script == "GameOver" && line == 0 && !openingDeathInProgress || script == "Opening" && line == 390) &&
                 !Flag("xSwitchWarrior5LvUpGameOver") && !Flag("xSwitchTutorialCurseUsage"))
             {
                 bool allowed = Run.RecordDeath(Settings.MaxDeaths, Settings.DeathPenaltySeconds);
@@ -766,7 +766,7 @@ public sealed partial class CupMod : MelonMod
                 Persist("running");
                 LoggerInstance.Msg($"Cup deaths: {Run.Deaths}/{Settings.MaxDeaths}; death penalty {Run.DeathPenalty.TotalSeconds}s.");
             }
-            if (script == "Title" && line == 20) { Finish("quit_to_title"); return; }
+            if (script == "Title" && line == 22) { Finish("quit_to_title"); return; }
             if (Route.EarlyEndingAt(script, line) is { } earlyEnding)
             {
                 Finish(Boss == null && earlyEnding == Target?.Id ? "clear" : "wrong_ending");
@@ -801,7 +801,7 @@ public sealed partial class CupMod : MelonMod
 
             if (Boss is { } boss)
             {
-                if (script == "Battle" && line == 4)
+                if (script == "Battle" && line == 5)
                     bossBattle = BossGoal.BattleId(Read("battleTarget"), Read("addEnemyResourceNames"));
                 if (BossGoal.IsVictoryMarker(script, line) && BossGoal.WinAt(script, line, ReadBattleTarget(),
                         Number("dungeonId"), script == "Scenario_Hero5" && Flag("tempHeroRoute5StealHit")) == boss)
@@ -913,7 +913,7 @@ public sealed partial class CupMod : MelonMod
         {
             var spot = command.PlaybackSpot;
             if (Run.Running) FinishEntertainmentCommand(command, spot.ScriptName, spot.LineIndex);
-            if (Run.Running && Settings.HarshTraining && spot.ScriptName == "Action" && spot.LineIndex == 1317)
+            if (Run.Running && Settings.HarshTraining && spot.ScriptName == "Action" && spot.LineIndex == 1322)
             {
                 AllowTrainingStealAfterHit();
                 if (trainingSmoke) TraceTrainingHitForSmoke();
@@ -1363,13 +1363,13 @@ public sealed partial class CupMod : MelonMod
             Observe("Ending", 33);
             vars.SetVariableValue("dungeonId", "9");
             vars.SetVariableValue("battleTarget", "priest");
-            Observe("Battle", 4972);
+            Observe("Battle", 4973);
             vars.SetVariableValue("battleTarget", "outcastRe");
-            Observe("Battle", 3565);
+            Observe("Battle", 3566);
             if (!Run.Running || filteredChoices != 0)
                 throw new InvalidOperationException("Boss mode stopped before a target victory or restricted story choices.");
             vars.SetVariableValue("battleTarget", "priest");
-            Observe("Battle", 3565);
+            Observe("Battle", 3566);
         }
         else
         {
@@ -1588,12 +1588,12 @@ public sealed partial class CupMod : MelonMod
         {
             ("Scenario_Hero1", 571) or ("Scenario_Mage1", 837) or ("Scenario_Warrior1", 1306) or ("Scenario_Priest1", 689) => 1,
             ("Scenario_Hero2", 1344) or ("Scenario_Mage2", 2328) or ("Scenario_Warrior2", 3370) or ("Scenario_Priest2", 1863) => 2,
-            ("Scenario_Hero3", 2362) or ("Scenario_Mage3", 970) or ("Scenario_Warrior3", 1591) or ("Scenario_Priest3", 1755) => 3,
-            ("Scenario_Hero4", 1442) or ("Scenario_Mage4", 1330) or ("Scenario_Warrior4", 1362) or ("Scenario_Priest4", 2245) => 4,
+            ("Scenario_Hero3", 2362) or ("Scenario_Mage3", 970) or ("Scenario_Warrior3", 1592) or ("Scenario_Priest3", 1755) => 3,
+            ("Scenario_Hero4", 1446) or ("Scenario_Mage4", 1330) or ("Scenario_Warrior4", 1362) or ("Scenario_Priest4", 2245) => 4,
             _ => 0
         };
         if (boss > 0) Split(boss * 100, T($"已击败第 {boss} 层首领", $"Floor {boss} Boss Defeated"));
-        if (script == "Battle" && line == 6568 && Number("dungeonId") >= 5 &&
+        if (script == "Battle" && line == 6571 && Number("dungeonId") >= 5 &&
             Number("xPriestFinalPhase") is >= 1 and <= 3)
         {
             int phase = Number("xPriestFinalPhase");
@@ -1622,14 +1622,14 @@ public sealed partial class CupMod : MelonMod
             return;
         }
 
-        if (script != "Battle" || line is not (4 or 6568 or 8223)) return;
+        if (script != "Battle" || line is not (5 or 6571 or 8231)) return;
         if (BossGoal.ForBattle(ReadBattleTarget(), Number("dungeonId")) != boss) return;
         int rank = (boss.Floor - 1) * 100 + 90;
-        if (line == 4)
+        if (line == 5)
             Split(rank, T("已进入目标 Boss 战", "Target Boss Battle Entered"));
         else
         {
-            int phase = Number(line == 6568 ? "xPriestFinalPhase" : "xGlausFinalPhase");
+            int phase = Number(line == 6571 ? "xPriestFinalPhase" : "xGlausFinalPhase");
             if (phase is >= 1 and <= 3 && (boss.Id != "priest" || !Flag("xSwitchRunAllowed")))
                 Split(rank + phase, T($"目标 Boss · 完成第 {phase} 阶段", $"Target Boss · Phase {phase} Complete"));
         }

@@ -19,6 +19,8 @@ public sealed partial class RivalMod
         Card.Fire => "火附魔", Card.Freeze => "冰附魔", Card.Thunder => "雷附魔", Card.Poison => "毒附魔",
         Card.Love => "对战士的爱", Card.Dominate => "傀儡", Card.Doll => "召唤傀儡",
         Card.Codex => "法典", Card.Barrier => "召唤屏障", Card.Armor => "覆甲",
+        Card.HeldSword => "赝品之剑", Card.HeldEating => "捕食", Card.HeldSplit => "分裂",
+        Card.HeldActivation => "活性化", Card.HeldPredation => "捕食形态",
         _ => ""
     };
 
@@ -27,7 +29,7 @@ public sealed partial class RivalMod
         Card.Sword => "destructionMagicSword", Card.Dagger or Card.Switch => "hunterDagger",
         Card.Thread => "doll", Card.CodexWeapon => "magiaTakt", Card.Punch => "default",
         Card.Steal => "hookRope", Card.Love => "warriorHead", Card.Dominate => "dominationWand",
-        Card.Codex => "spellBook", _ => null
+        Card.Codex => "spellBook", Card.HeldSword => "fakeSword", Card.HeldEating => "eating", _ => null
     };
 
     private static string? NewIcon(Card card) => card switch
@@ -46,7 +48,7 @@ public sealed partial class RivalMod
     private static bool TryCard(int number, out Card card)
     {
         card = (Card)number;
-        return number is <= -7101 and >= -7144 && Enum.IsDefined(card);
+        return number is <= -7101 and >= -7155 && Enum.IsDefined(card);
     }
 
     private void InstallCardHooks()
@@ -108,7 +110,7 @@ public sealed partial class RivalMod
     private static bool DisplayIcon(ItemData __instance, ref string __result)
     {
         if (!TryCard(__instance.resourceName, out var card)) return true;
-        __result = OriginalIcon(card) ?? __instance.resourceName;
+        __result = IsHeldCard(card) ? __instance.resourceName : OriginalIcon(card) ?? __instance.resourceName;
         return false;
     }
 
@@ -119,7 +121,17 @@ public sealed partial class RivalMod
             __result = true;
             return false;
         }
-        if (!TryCard(__instance.resourceName, out _)) return true;
+        if (!TryCard(__instance.resourceName, out var card)) return true;
+        if (card == Card.HeldSword)
+        {
+            // Native canStealItem requires positive durability and a breaking weapon.
+            // This private weapon has infinite durability. Grant weapon
+            // eligibility only; EnemyService still requires the target to be broken.
+            __result = active is { IsHeldBattle: true } held &&
+                (robberySectionActor ?? held.Read("turnCharacter")) == "partner" && IsWeaponAttack(__instance) &&
+                Engine.GetService<ItemService>().GetItemTargetExEffectValue(__instance, nameof(ExEffect.cantStealItem)) <= 0;
+            return false;
+        }
         __result = false;
         return false;
     }
@@ -132,7 +144,7 @@ public sealed partial class RivalMod
          Engine.GetService<ItemService>().GetItemTargetExEffectValue(item!, nameof(ExEffect.cantStealItem)) <= 0);
 
     private static bool IsWeaponAttack(ItemData? item) => item != null &&
-        (!TryCard(item.resourceName, out var card) || card is Card.Sword or Card.Dagger) &&
+        (!TryCard(item.resourceName, out var card) || card is Card.Sword or Card.Dagger or Card.HeldSword) &&
         item.HasDirectEnemyAttackForCurrentUse(null, false);
 
     [ThreadStatic]
@@ -198,6 +210,12 @@ public sealed partial class RivalMod
     private static bool LoadCardIcon(string __0, ref UniTask<Sprite> __result)
     {
         if (active is not { } mod || !TryCard(__0, out var card)) return true;
+        if (IsHeldCard(card))
+        {
+            string key = HeldIconKey(card, mod.HeldPredation);
+            __result = UniTask.FromResult(mod.HeldUi.Icon(key));
+            return false;
+        }
         var local = NewIcon(card);
         local ??= card switch
         {
@@ -222,6 +240,7 @@ public sealed partial class RivalMod
     private ItemData GetCard(Card card)
     {
         if (cards.TryGetValue(card, out var found)) return found;
+        if (IsHeldCard(card)) return BuildHeldCard(card);
         var id = CardPrefix + card;
         var actionSet = new ActionSetData
         {
@@ -290,6 +309,7 @@ public sealed partial class RivalMod
 
     private void RefreshCards()
     {
+        if (Role == Rival.Held) { RefreshHeldCards(); return; }
         var stats = CurrentStats();
         int lv = Number("partnerLv");
         GetCard(Card.Sword).battleActionSetData.actionValues[0] = 18;

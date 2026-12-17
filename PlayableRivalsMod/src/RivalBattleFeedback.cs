@@ -48,7 +48,8 @@ public sealed partial class RivalMod
         if (Time.unscaledTime < nextBattleFeedbackRefresh) return;
         nextBattleFeedbackRefresh = Time.unscaledTime + 0.12f;
 
-        bool inBattle = IsRivalBattle && Flag(BattleKey);
+        // Held uses the stock status, state and card UI; it has no extra HUD panel.
+        bool inBattle = IsRivalBattle && !IsHeldBattle && Flag(BattleKey);
         string message = inBattle && Time.unscaledTime < battleFeedbackUntil ? battleFeedback : "";
         if (inBattle && message.Length == 0)
         {

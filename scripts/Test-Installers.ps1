@@ -24,7 +24,8 @@ $hostFxr = 'MelonLoader/Dependencies/dotnet/host/fxr/6.0.36/hostfxr.dll'
 $retainedWriteTime = [datetime]::new(2000, 1, 1, 0, 0, 0, [DateTimeKind]::Utc)
 $payloads = [ordered]@{
     Cup = @('Launch-Cup.cmd', 'Mods/AnnihilatedCup.dll', 'Mods/AnnihilatedRoomRetry.dll')
-    Gallery = @('Mods/AnnihilatedGallery.dll')
+    PriestCatEars = @('Mods/AnnihilatedPriestCatEars.dll')
+    StorySkip = @('Mods/AnnihilatedStorySkip.dll')
     RoomRetry = @('Mods/AnnihilatedRoomRetry.dll')
     AttackModeSwitch = @('Mods/AnnihilatedAttackModeSwitch.dll')
     SaveSlotUnlimiter = @('Mods/SaveSlotUnlimiter.dll')
@@ -34,7 +35,7 @@ $payloads = [ordered]@{
     DragonSkin = @('Mods/AnnihilatedTextureOverride.dll', 'UserData/TextureOverrides/Enemy/dragon.png', 'UserData/TextureOverrides/Item/dragonEye.png')
     BonfireFusion = @('Mods/BonfireFusion.dll')
 }
-$native = @('Cup', 'Gallery', 'SaveSlotUnlimiter', 'PlayableRivals')
+$native = @('Cup', 'StorySkip', 'PriestCatEars', 'SaveSlotUnlimiter', 'PlayableRivals')
 $expectedDependencies = @{
     'version.dll' = '0CE7A4E530C7F83F172A2C44AED45EEDB3BDCF06B83760F143A0FBA6885FA929'
     'MelonLoader/net6/MelonLoader.dll' = 'BDD43DC0F3893C208C95389B863AB61C967AE14204DA0DD8051647E754C8709B'
@@ -64,7 +65,7 @@ function Run-Installer([string]$From, [string]$Target, [string]$Launcher, [bool]
     }
 }
 
-if (!$Package) { $Package = @($payloads.Keys | Where-Object { $_ -ne 'Gallery' }) }
+if (!$Package) { $Package = @('Cup', 'PlayableRivals', 'PriestCatEars', 'StorySkip', 'SaveSlotUnlimiter') }
 $oldCache = $env:ANNIHILATED_INSTALL_CACHE
 $oldPause = $env:ANNIHILATED_INSTALL_NO_PAUSE
 try {
@@ -72,7 +73,7 @@ try {
     $env:ANNIHILATED_INSTALL_NO_PAUSE = '1'
     foreach ($id in $Package) {
         if (!$payloads.Contains($id)) { throw "Unknown package: $id" }
-        $archive = Join-Path $dist "Annihilated-$id-Build26845264-Online.zip"
+        $archive = Join-Path $dist "Annihilated-$id-Build27471082-Online.zip"
         $extracted = Join-Path $fixtures "$id package"
         [IO.Compression.ZipFile]::ExtractToDirectory($archive, $extracted)
         $fixture = Join-Path $fixtures "$id game"
@@ -83,7 +84,7 @@ try {
             $fixture = Join-Path $fixtures 'Steam library/steamapps/common/角色 game'
             New-TestGame $fixture
             [IO.File]::WriteAllText((Join-Path $fixtures 'Steam library/steamapps/appmanifest_2638080.acf'),
-                '"AppState" { "appid" "2638080" "installdir" "角色 game" "buildid" "26845264" }')
+                '"AppState" { "appid" "2638080" "installdir" "角色 game" "buildid" "27471082" }')
         }
 
         $metadataFile = Join-Path $fixture $metadata
@@ -93,12 +94,12 @@ try {
         if ($id -in $native) {
             $catalogFile = Join-Path $fixture $catalog
             [IO.File]::WriteAllText($catalogFile, ('0' * 32))
-            Run-Installer $extracted $fixture '一键安装.cmd' $false '26845264'
+            Run-Installer $extracted $fixture '一键安装.cmd' $false '27471082'
             if ($id -eq 'PlayableRivals') {
                 $manifestFile = Join-Path $fixtures 'Steam library/steamapps/appmanifest_2638080.acf'
                 [IO.File]::WriteAllText($manifestFile,
                     '"AppState" { "appid" "2638080" "installdir" "角色 game" "buildid" "26705080" }')
-                Run-Installer $extracted $fixture 'Install.cmd' $false '26845264.*26705080.*SHA-256'
+                Run-Installer $extracted $fixture 'Install.cmd' $false '27471082.*26705080.*SHA-256'
                 if (Test-Path -LiteralPath (Join-Path $fixture 'Mods/AnnihilatedPlayableRivals.dll')) {
                     throw 'An incompatible game received the Playable Rivals payload.'
                 }

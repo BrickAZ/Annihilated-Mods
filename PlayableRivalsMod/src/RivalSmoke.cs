@@ -37,7 +37,7 @@ public sealed partial class RivalMod
             .Single(m => string.Equals(m.ModuleName, "GameAssembly.dll", StringComparison.OrdinalIgnoreCase));
         smokeSaveCallback = ConfigureSmokeSaves;
         LoggerInstance.Msg($"RIVALS SMOKE PROFILE {smokeRoute}");
-        var address = module!.BaseAddress + 0xB22680;
+        var address = module!.BaseAddress + 0xB3E5A0;
         smokeSaveHook = new NativeHook<StateConstructor>(address, Marshal.GetFunctionPointerForDelegate(smokeSaveCallback));
         smokeSaveHook.Attach();
         if (smokeSaveHook!.TrampolineHandle == address) throw new InvalidOperationException("Smoke save profile hook failed.");
@@ -77,7 +77,7 @@ public sealed partial class RivalMod
             ?? Resources.FindObjectsOfTypeAll<TitleMenu>().FirstOrDefault(menu => menu != null && menu.gameObject.activeInHierarchy);
         if (title?.Visible != true) return;
         smokeStarted = true;
-        MelonCoroutines.Start(Smoke());
+        MelonCoroutines.Start(smokeRoute == "priest" && HeldSmokeLoad ? GuardHeldReload() : Smoke());
     }
 
     private System.Collections.IEnumerator Smoke()
@@ -134,6 +134,8 @@ public sealed partial class RivalMod
                 yield return new WaitForSecondsRealtime(0.35f);
                 yield return null;
                 LoggerInstance.Msg("RIVALS SELECTION ART " + replacedArt.Count);
+                if (smokeRoute == "priest" && HeldSmokeCase == "selection")
+                { yield return GuardHeldSelectionSmoke(); yield break; }
                 if (smokeSwap)
                 {
                     yield return VerifySelection();
@@ -147,7 +149,7 @@ public sealed partial class RivalMod
                             entry.Cards.Length != 2 || entry.Cards[0] != ((int)first).ToString(System.Globalization.CultureInfo.InvariantCulture))
                             all = false;
                     }
-                    if (!all || replacedArt.Count != 3)
+                    if (!all || replacedArt.Count != 4)
                     {
                         LoggerInstance.Error($"RIVALS SMOKE FAILED selection art or preview entries: art={replacedArt.Count}, entries={preview?.entries?.Count}");
                         yield break;
@@ -171,7 +173,7 @@ public sealed partial class RivalMod
 
         // Synthetic battle begins after a real click through all three native selection buttons.
         player.Stop();
-        var battle = Script.FromScriptText(name+"Battle", """
+        var battleText = """
 @clearChoice * wait:false
 @set playerType=2
 @set playerCharacter="player"
@@ -191,7 +193,10 @@ public sealed partial class RivalMod
 @set addEnemyPositions="0.5"
 @gosub Battle.Start
 @stop
-""", (string?)null);
+""";
+        if (smokeRoute == "priest" && HeldSmokeCase == "finalentry")
+            battleText = battleText.Replace("@set battleTarget=\"\"", "@set battleTarget=\"priest\"").Replace("\"goblin\"", "\"priest\"");
+        var battle = Script.FromScriptText(name+"Battle", battleText, (string?)null);
         loader.LoadedResources.Add(new ResourceLoader<Script>.LoadedResource(
             new Resource<Script>(source.BuildFullPath(name+"Battle"), battle), source));
         var start = player.PreloadAndPlayAsync(battle);
@@ -236,6 +241,7 @@ public sealed partial class RivalMod
         yield return null;
         LoggerInstance.Msg("RIVALS ART IN USE " + string.Join(", ", art.Keys));
         var item = Engine.GetService<ItemService>().GetItemBySlotNumber((int)weapon);
+        if (smokeRoute == "priest") { yield return GuardHeldSmoke(continueInput); yield break; }
         if (item?.battleActionSetData?.actionNames.Length != 1)
         {
             LoggerInstance.Error("RIVALS SMOKE FAILED missing native action data");

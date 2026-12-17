@@ -12,9 +12,9 @@ namespace CupCompetition;
 internal sealed class NativeRandom : IDisposable
 {
     // IL2CPP method addresses for the GameAssembly.dll validated at cup startup.
-    private const int CreateMapMoveNextRva = 0x86AAA0;
-    private const int StateManagerConstructorRva = 0xB22680;
-    private const int ChoiceMapSpaceClickRva = 0x7CE490;
+    private const int CreateMapMoveNextRva = 0x8A7490;
+    private const int StateManagerConstructorRva = 0xB3E5A0;
+    private const int ChoiceMapSpaceClickRva = 0x7F0080;
 
     [UnmanagedFunctionPointer(CallingConvention.Cdecl)]
     private delegate void MapMoveNext(IntPtr state, IntPtr method);

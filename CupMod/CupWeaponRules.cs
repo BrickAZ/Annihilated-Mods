@@ -39,7 +39,7 @@ public sealed partial class CupMod
                 // Opening invokes the same starter-inventory reset again before entering the dungeon.
                 openingWeaponCurse = 0;
                 break;
-            case ("Action", 2248):
+            case ("Action", 2254):
                 stealAddPending = stealAddActive = false;
                 int slot = Number("selectCommand");
                 playerKickSteal = slot == -101 && Read("actionUserId") == "player" && Read("timing") == "battle";
@@ -55,17 +55,17 @@ public sealed partial class CupMod
                     if (IsWeapon(source)) drushSource = source!.Pointer;
                 }
                 break;
-            case ("Action", 2289 or 2316):
+            case ("Action", 2295 or 2322):
                 stealAddPending = true;
                 break;
             case ("Func", 137):
                 stealAddActive = stealAddPending && Read("addItem") == Read("enemyStealItem");
                 stealAddPending = false;
                 break;
-            case ("Action", 2322):
+            case ("Action", 2328):
                 stealAddPending = stealAddActive = false;
                 break;
-            case ("Battle", 1610 or 3454 or 3471 or 3565):
+            case ("Battle", 1611 or 3455 or 3472 or 3566):
             case ("Dungeon", 338):
             case ("GameOver", 0):
                 SettleWeaponReplacement();
